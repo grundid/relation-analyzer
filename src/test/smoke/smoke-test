@@ -17,6 +17,7 @@ import re
 import site
 import subprocess
 import sys
+import time
 import urllib.parse
 import urllib.request
 
@@ -37,28 +38,40 @@ def ensure_package(name):
 class SmokeTest:
   """Runs HTTP checks against a Relation Analyzer instance and records the results."""
 
-  def __init__(self, base_url):
-    """Store the base URL and start with no failures."""
+  def __init__(self, base_url, retry_unavailable):
+    """Store the base URL and whether to retry searches that report Overpass as unavailable."""
     self.base_url = base_url if base_url.endswith("/") else base_url + "/"
+    self.retry_unavailable = retry_unavailable
     self.failures = []
 
   def get(self, path, params=None, language="en"):
     """Return the final URL and the decoded body of a GET request, following redirects."""
+    if path != "searchRelation":
+      print("     GET %s%s" % (path, "?" + urllib.parse.urlencode(params) if params else ""))
     url = self.base_url + path + ("?" + urllib.parse.urlencode(params) if params else "")
     request = urllib.request.Request(url, headers={"Accept-Language": language})
     with urllib.request.urlopen(request, timeout=180) as response:
       return response.geturl(), response.read().decode("utf-8")
 
   def search(self, params, language="en"):
-    """Return the result rows, the shown/total counts and the message text of a search."""
-    body = self.get("searchRelation", params, language)[1]
-    rows = []
-    for row in re.findall(r'<tr class="[^"]*">(.*?)</tr>', body, re.S):
-      cells = [html.unescape(re.sub(r"<[^>]+>", "", cell)).strip() for cell in re.findall(r"<td>(.*?)</td>", row, re.S)]
-      rows.append(dict(zip(["id", "name", "type", "route", "ref", "network", "operator"], cells)))
-    counts = re.search(r"(\d+)/(\d+)\.", body)
-    text = html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", body)))
-    return rows, (int(counts.group(1)), int(counts.group(2))) if counts else (0, 0), text
+    """Return the result rows, the shown/total counts and the page text of a search, retrying while Overpass is unavailable."""
+    for attempt in range(1, 5):
+      start = time.time()
+      body = self.get("searchRelation", params, language)[1]
+      rows = []
+      for row in re.findall(r'<tr class="[^"]*">(.*?)</tr>', body, re.S):
+        cells = [html.unescape(re.sub(r"<[^>]+>", "", cell)).strip() for cell in re.findall(r"<td>(.*?)</td>", row, re.S)]
+        rows.append(dict(zip(["id", "name", "type", "route", "ref", "network", "operator"], cells)))
+      match = re.search(r"(\d+)/(\d+)\.", body)
+      counts = (int(match.group(1)), int(match.group(2))) if match else (0, 0)
+      text = html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", body)))
+      alerts = [html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", a))).strip() for a in re.findall(r'class="alert alert-error">(.*?)</div>', body, re.S)]
+      print("     search %s [%s]: %d/%d, %.1fs%s" % (urllib.parse.urlencode(params), language, counts[0], counts[1], time.time() - start, " | " + " | ".join(alerts) if alerts else ""))
+      if not self.retry_unavailable or "The search is not available right now." not in text or attempt == 4:
+        return rows, counts, text
+      delay = 30 * attempt
+      print("     Overpass unavailable, retrying in %ds (attempt %d of 4)" % (delay, attempt + 1))
+      time.sleep(delay)
 
   def check(self, number, name, condition, detail=""):
     """Print the outcome of one check and remember it if it failed."""
@@ -117,9 +130,11 @@ class SmokeTest:
 
 def main():
   """Parse the command line, run the checks and exit non-zero on failure."""
+  sys.stdout.reconfigure(line_buffering=True)
   docopt = ensure_package("docopt").docopt
   arguments = docopt(__doc__)
-  smoke_test = SmokeTest(arguments["--base-url"])
+  print("Smoke test of %s" % arguments["--base-url"])
+  smoke_test = SmokeTest(arguments["--base-url"], not arguments["--expect-unavailable"])
   if arguments["--expect-unavailable"]:
     smoke_test.run_unavailable()
   else:
