@@ -1,0 +1,34 @@
+name: Smoke test
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  smoke-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build and start
+        run: docker compose up -d --build
+
+      - name: Only the analyzer runs
+        run: test "$(docker compose config --services)" = "relation-analyzer"
+
+      - name: Wait for Tomcat
+        run: timeout 300 sh -c 'until curl -sf http://localhost/ >/dev/null; do sleep 5; done'
+
+      - name: Smoke test with the default Overpass server
+        run: src/test/smoke/smoke-test --base-url=http://localhost/
+
+      - name: Smoke test with an unreachable Overpass server
+        run: |
+          docker run -d -p 8081:8080 -e OVERPASS_URL=https://overpass.invalid/api/interpreter "$(docker compose images -q relation-analyzer)"
+          timeout 300 sh -c 'until curl -sf http://localhost:8081/ >/dev/null; do sleep 5; done'
+          src/test/smoke/smoke-test --expect-unavailable --base-url=http://localhost:8081/
+
+      - name: Logs
+        if: always()
+        run: docker compose logs
