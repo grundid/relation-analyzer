@@ -23,7 +23,6 @@ import java.util.List;
 import javax.validation.Valid;
 
 import org.osmsurround.ra.dao.Relation;
-import org.osmsurround.ra.dao.RelationSearch;
 import org.osmsurround.ra.taginfo.TagInfoService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Controller;
@@ -37,7 +36,7 @@ import org.springframework.web.servlet.ModelAndView;
 public class SearchRelationController {
 
 	@Autowired
-	private RelationSearch relationSearch;
+	private OverpassRelationSearch relationSearch;
 	@Autowired
 	private TagInfoService tagInfoService;
 
@@ -50,7 +49,17 @@ public class SearchRelationController {
 			modelAndView.addObject("result", new SearchResult(Collections.EMPTY_LIST));
 		}
 		else {
-			List<Relation> list = relationSearch.search(searchModel);
+			List<Relation> list;
+			try {
+				list = relationSearch.search(searchModel);
+			}
+			catch (RelationSearchException e) {
+				list = Collections.emptyList();
+				modelAndView.addObject("searchError", e.getErrorCode());
+				if (e.getField() != null)
+					modelAndView.addObject("searchErrorField", e.getField().getLabelCode());
+				modelAndView.addObject("searchErrorDetail", e.getDetail());
+			}
 			modelAndView.addObject("result", new SearchResult(list));
 		}
 

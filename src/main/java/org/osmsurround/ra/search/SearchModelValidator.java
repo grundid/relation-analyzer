@@ -35,7 +35,7 @@ public class SearchModelValidator implements ConstraintValidator<ValidSearchMode
 
 	private boolean hasValidText(String value) {
 		if (StringUtils.hasText(value)) {
-			return StringUtils.hasText(value.replaceAll("%", ""));
+			return StringUtils.hasText(value.replaceAll("\\.(\\*|\\+|\\?|\\{\\d*(,\\d*)?\\})?", ""));
 		}
 		return false;
 	}

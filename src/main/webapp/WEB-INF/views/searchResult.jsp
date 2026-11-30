@@ -13,6 +13,23 @@
 	<div class="container">
 		<%@ include file="includes/searchForm.jspf"%>
 
+		<c:if test="${not empty searchError}">
+			<div class="alert alert-error">
+				<c:choose>
+					<c:when test="${not empty searchErrorField}">
+						<spring:message code="${searchErrorField}" var="searchErrorFieldLabel" />
+						<spring:message code="search.invalid.field" arguments="${searchErrorFieldLabel}" htmlEscape="true" />
+					</c:when>
+					<c:otherwise>
+						<spring:message code="${searchError}" />
+					</c:otherwise>
+				</c:choose>
+				<c:if test="${not empty searchErrorDetail}">
+					<br /><spring:escapeBody>${searchErrorDetail}</spring:escapeBody>
+				</c:if>
+			</div>
+		</c:if>
+
 		<c:if test="${result.totalAmount > 0}">
 			<p>
 				<spring:message code="label.showing.relation" />
