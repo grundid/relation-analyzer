@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <osm version="0.6" generator="Overpass API 0.7.62.11 87bfad18">
 <note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
-<meta osm_base="2026-11-30T10:11:16Z"/>
+<meta osm_base="2026-11-30T10:29:36Z"/>
 
+  <count id="0">
+    <tag k="nodes" v="0"/>
+    <tag k="ways" v="0"/>
+    <tag k="relations" v="44"/>
+    <tag k="total" v="44"/>
+  </count>
   <relation id="2171555">
     <tag k="alt_name" v="Rhine Route"/>
     <tag k="colour" v="#2f5093"/>

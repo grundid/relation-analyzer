@@ -27,6 +27,7 @@ import org.springframework.web.util.HtmlUtils;
 public class OverpassRelationSearch {
 
 	private static final Pattern ERROR = Pattern.compile("Error</strong>: line (\\d+): ([^<]*)");
+	private static final Pattern COUNT = Pattern.compile("<count[^>]*>.*?<tag k=\"relations\" v=\"(\\d+)\"", Pattern.DOTALL);
 
 	private static final Comparator<Relation> ORDER = new Comparator<Relation>() {
 
@@ -52,7 +53,7 @@ public class OverpassRelationSearch {
 	@Value("${overpassUrl}")
 	private String overpassUrl;
 
-	public List<Relation> search(SearchModel searchModel) {
+	public SearchResult search(SearchModel searchModel) {
 		OverpassQuery overpassQuery = new OverpassQuery(searchModel);
 		String response;
 		try {
@@ -69,7 +70,9 @@ public class OverpassRelationSearch {
 		}
 		if (response == null || response.contains("<remark>"))
 			throw new RelationSearchException("search.unavailable", null, null, null);
-		return createRelations(JAXB.unmarshal(new StringReader(response), Osm.class));
+		List<Relation> relations = createRelations(JAXB.unmarshal(new StringReader(response), Osm.class));
+		Matcher matcher = COUNT.matcher(response);
+		return new SearchResult(relations, matcher.find() ? Integer.parseInt(matcher.group(1)) : relations.size());
 	}
 
 	private RelationSearchException createInvalidPatternException(OverpassQuery overpassQuery,

@@ -1,0 +1,1233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Overpass API 0.7.62.11 87bfad18">
+<note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
+<meta osm_base="2026-11-30T10:29:36Z"/>
+
+  <count id="0">
+    <tag k="nodes" v="0"/>
+    <tag k="ways" v="0"/>
+    <tag k="relations" v="54815"/>
+    <tag k="total" v="54815"/>
+  </count>
+  <relation id="2252">
+    <tag k="name" v="Köhlerweg"/>
+    <tag k="type" v="street"/>
+  </relation>
+  <relation id="2253">
+    <tag k="name" v="Seerainweg"/>
+    <tag k="type" v="street"/>
+  </relation>
+  <relation id="2258">
+    <tag k="name" v="Ebenechtweg"/>
+    <tag k="type" v="street"/>
+  </relation>
+  <relation id="2264">
+    <tag k="name" v="Kirchweg"/>
+    <tag k="type" v="street"/>
+  </relation>
+  <relation id="2304">
+    <tag k="colour" v="red"/>
+    <tag k="from" v="Fischbeker Heideweg"/>
+    <tag k="gtfs:feed" v="DE-HH-HVV"/>
+    <tag k="gtfs:route_id" v="1336_3"/>
+    <tag k="gtfs:trip_id:sample" v="50897504"/>
+    <tag k="name" v="Bus 250: Fischbeker Heideweg =&gt; Bf. Altona"/>
+    <tag k="network" v="Hamburger Verkehrsverbund"/>
+    <tag k="network:guid" v="DE-HH-HVV"/>
+    <tag k="network:short" v="HVV"/>
+    <tag k="network:wikidata" v="Q896916"/>
+    <tag k="network:wikipedia" v="de:Hamburger Verkehrsverbund"/>
+    <tag k="operator" v="Hamburger Hochbahn AG"/>
+    <tag k="operator:short" v="HHA"/>
+    <tag k="operator:wikidata" v="Q6442"/>
+    <tag k="operator:wikipedia" v="de:Hamburger Hochbahn"/>
+    <tag k="public_transport:version" v="2"/>
+    <tag k="ref" v="250"/>
+    <tag k="route" v="bus"/>
+    <tag k="to" v="Bf. Altona"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="2381">
+    <tag k="distance" v="6"/>
+    <tag k="name" v="Moorwanderweg Tanner Moor"/>
+    <tag k="network" v="lwn"/>
+    <tag k="note" v="http://wiki.openstreetmap.org/wiki/WikiProject_Austria/Wanderwege"/>
+    <tag k="osmc:symbol" v="green:green_frame:MWW:green"/>
+    <tag k="ref" v="35"/>
+    <tag k="route" v="hiking"/>
+    <tag k="symbol" v="Grün Moorwanderweg"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="2841">
+    <tag k="description" v="[BNF 80001] Nürnberg-Amberg-Regensburg-Riedenburg-Neumarkt"/>
+    <tag k="name" v="Fünf-Flüsse-Radweg (Hauptweg)"/>
+    <tag k="network" v="rcn"/>
+    <tag k="osmc:symbol" v="blue:white:blue_fork:5F:black"/>
+    <tag k="ref" v="FFR"/>
+    <tag k="roundtrip" v="yes"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://fuenf-fluesse-radweg.info"/>
+    <tag k="wiki:symbol" v="Fünf-flüsse-radweg-logo.jpg"/>
+    <tag k="wikidata" v="Q16548583"/>
+    <tag k="wikipedia" v="de:Fünf-Flüsse-Radweg"/>
+  </relation>
+  <relation id="2869">
+    <tag k="description" v="[FAV 106] Nürnberg Buchenbühl – Erlangen Hbf."/>
+    <tag k="distance" v="19.0"/>
+    <tag k="name" v="Wanderweg Buchenbühl – Erlangen"/>
+    <tag k="network" v="rwn"/>
+    <tag k="note" v="Wanderweg wurde durch Erlangen ergänzt"/>
+    <tag k="operator" v="Fränkischer Albverein"/>
+    <tag k="osmc:status" v="complete"/>
+    <tag k="osmc:symbol" v="blue:white:blue_cross"/>
+    <tag k="route" v="hiking"/>
+    <tag k="symbol" v="Blaues Kreuz auf weißem Grund"/>
+    <tag k="type" v="route"/>
+    <tag k="wiki:symbol" v="BKW.png"/>
+  </relation>
+  <relation id="2944">
+    <tag k="description:de" v="Radweg entlang des obergermanisch-rätischen Limes von Bad Hönningen bis Regensburg, unterteilt in 6 Abschnitte"/>
+    <tag k="distance" v="820 km"/>
+    <tag k="name" v="Deutscher Limes-Radweg"/>
+    <tag k="network" v="ncn"/>
+    <tag k="note" v="ACHTUNG: Bitte die Teilwege in die entsprechenden Unterrelationen einfügen. ncn, geht durch mehrere Länder."/>
+    <tag k="ref" v="Lim"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="superroute"/>
+    <tag k="url" v="http://www.limesstrasse.de"/>
+    <tag k="wikidata" v="Q1205080"/>
+    <tag k="wikipedia" v="de:Deutscher Limes-Radweg"/>
+  </relation>
+  <relation id="3203">
+    <tag k="name" v="Tore-Türme-Schlösser-Radweg"/>
+    <tag k="network" v="lcn"/>
+    <tag k="operator" v="Tourismusverband Fränkisches Seenland GBR"/>
+    <tag k="osmc:symbol" v="green:white:blue_dot:T:green"/>
+    <tag k="ref" v="TTS"/>
+    <tag k="roundtrip" v="yes"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="signed_direction" v="no"/>
+    <tag k="source" v="signage"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://www.fraenkisches-seenland.de/wege/tore-tuerme-schloesser_radweg-645/"/>
+  </relation>
+  <relation id="3306">
+    <tag k="description" v="[BNF 80001] Variante Altenstittenbach-Reichenschwand"/>
+    <tag k="name" v="Fünf-Flüsse-Radweg (07)"/>
+    <tag k="network" v="rcn"/>
+    <tag k="note" v="comleted by cycling_zno Variante von 5F Haupt Relation 2841"/>
+    <tag k="rcn_ref" v="5F"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="tcn" v="yes"/>
+    <tag k="type" v="route"/>
+    <tag k="wiki:symbol" v="Fünf-flüsse-radweg-logo.jpg"/>
+    <tag k="wikidata" v="Q16548583"/>
+    <tag k="wikipedia" v="de:5-Flüsse-Radweg"/>
+  </relation>
+  <relation id="3312">
+    <tag k="lcn_ref" v="ERH9"/>
+    <tag k="name" v="Radweg 9 Regionalnetz (Mittelfranken)"/>
+    <tag k="network" v="lcn"/>
+    <tag k="ref" v="ERH 9"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="3533">
+    <tag k="name" v="Götzenweg"/>
+    <tag k="type" v="street"/>
+  </relation>
+  <relation id="3630">
+    <tag k="name" v="Orlaradweg"/>
+    <tag k="network" v="rcn"/>
+    <tag k="ref" v="Orla"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://www.thueringen-entdecken.de/w/orla-radwanderweg-thueringen"/>
+  </relation>
+  <relation id="3687">
+    <tag k="name" v="Mittelbügweg"/>
+    <tag k="type" v="street"/>
+  </relation>
+  <relation id="3701">
+    <tag k="from" v="Nürnberg"/>
+    <tag k="name" v="Reichswald Fränkische Schweiz Radweg"/>
+    <tag k="network" v="rcn"/>
+    <tag k="operator" v="Landkreis Erlangen-Höchstadt"/>
+    <tag k="rcn_ref" v="RF"/>
+    <tag k="ref" v="RF"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="to" v="Kirchehrenbach"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="3721">
+    <tag k="distance" v="6.6"/>
+    <tag k="name" v="Wolfram-Unger-Weg"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="Fränkischer Albverein"/>
+    <tag k="osmc:status" v="complete"/>
+    <tag k="osmc:symbol" v="red:white:red_circle"/>
+    <tag k="roundtrip" v="yes"/>
+    <tag k="route" v="hiking"/>
+    <tag k="symbol" v="Roter Ring auf weißem Hintergrund"/>
+    <tag k="type" v="route"/>
+    <tag k="wiki:symbol" v="Ring_Rot.png"/>
+    <tag k="wikidata" v="Q106103154"/>
+  </relation>
+  <relation id="4041">
+    <tag k="alt_name" v="Ilmtal-Radweg"/>
+    <tag k="check_date:website" v="2026-11-01"/>
+    <tag k="distance" v="125"/>
+    <tag k="name" v="Ilmtal-Radweg"/>
+    <tag k="network" v="rcn"/>
+    <tag k="note" v="Zwischen Oettern und Buchfahrt gibt es aktuell zwei Ausschilderungen: über die K 511 und über den Forstweg am Campingplatz vorbei."/>
+    <tag k="ref" v="Ilm"/>
+    <tag k="roundtrip" v="no"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://www.ilmtal-radweg.de/"/>
+    <tag k="wikidata" v="Q1317213"/>
+    <tag k="wikipedia" v="de:Ilmtal-Radweg"/>
+  </relation>
+  <relation id="4042">
+    <tag k="description" v="Hessischer Fernradweg: Quelle der Fulda an der Wasserkuppe bis zur Vereinigung mit der Werra zur Weser bei Bad Karlshafen"/>
+    <tag k="distance" v="255"/>
+    <tag k="name" v="Fulda-Radweg"/>
+    <tag k="network" v="rcn"/>
+    <tag k="note" v="Alternativen in separate Relation ausgelagert"/>
+    <tag k="osmc:symbol" v="green:white:R1a:green"/>
+    <tag k="ref" v="R1"/>
+    <tag k="roundtrip" v="no"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://www.fuldaradweg-r1.de"/>
+    <tag k="wikidata" v="Q1473473"/>
+    <tag k="wikipedia" v="de:Fulda-Radweg"/>
+  </relation>
+  <relation id="4279">
+    <tag k="distance" v="47"/>
+    <tag k="name" v="Laura-Radweg"/>
+    <tag k="network" v="rcn"/>
+    <tag k="ref" v="Lau"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+    <tag k="wikipedia" v="de:Laura-Radweg"/>
+  </relation>
+  <relation id="4281">
+    <tag k="name" v="Mosel-Radweg"/>
+    <tag k="network" v="ncn"/>
+    <tag k="ref" v="Mosel"/>
+    <tag k="roundtrip" v="no"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="source" v="www.radwanderland.de/public/steckbriefe/mosel-radweg.pdf"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://mosel-radweg-etappen.com/"/>
+    <tag k="wikidata" v="Q1949067"/>
+    <tag k="wikipedia" v="de:Mosel-Radweg"/>
+  </relation>
+  <relation id="4304">
+    <tag k="distance" v="75"/>
+    <tag k="from" v="Schmücke"/>
+    <tag k="name" v="Gera-Radweg"/>
+    <tag k="network" v="rcn"/>
+    <tag k="ref" v="GER"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="to" v="Gebesee"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://www.gera-radweg.de/"/>
+    <tag k="wikidata" v="Q1320028"/>
+  </relation>
+  <relation id="4518">
+    <tag k="distance" v="8.3"/>
+    <tag k="name" v="Wanderrundweg um Eschenau"/>
+    <tag k="network" v="lwn"/>
+    <tag k="note" v="abgeschlossen (Dez. 2012 by cycling_zno)"/>
+    <tag k="operator" v="Gemeinde Eckental"/>
+    <tag k="osmc:status" v="complete"/>
+    <tag k="osmc:symbol" v="red:red:red_rectangle:3:white"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+    <tag k="wiki:symbol" v="Weise3_auf_rotem_rechteck.png"/>
+  </relation>
+  <relation id="4519">
+    <tag k="description" v="[LOC 33304] (224) Eschenau, Tennisplätze – Endrisch-Graben – Hormesweiher – Lettenbühl – Eschenau, Tennisplätze"/>
+    <tag k="distance" v="9.2 km"/>
+    <tag k="name" v="Rundweg um Eckenhaid"/>
+    <tag k="network" v="lwn"/>
+    <tag k="note" v="abgeschlossen (Dez. 2012 by cycling_zno)"/>
+    <tag k="operator" v="Gemeinde Eckental"/>
+    <tag k="osmc:status" v="complete"/>
+    <tag k="osmc:symbol" v="red:red:red_rectangle:4:white"/>
+    <tag k="route" v="hiking"/>
+    <tag k="symbol" v="Weiße 4 auf rotem Grund"/>
+    <tag k="type" v="route"/>
+    <tag k="wiki:symbol" v="Weise4 auf rotem rechteck.png"/>
+  </relation>
+  <relation id="4539">
+    <tag k="description" v="[LOC 33305] (225) Ebach – Mausgesees – Lettenbühl – Eschenau-Nordost – Forth, Schloß – Lindenmühle – Ebach"/>
+    <tag k="distance" v="11.4 km"/>
+    <tag k="name" v="Wanderweg Rundweg um Forth"/>
+    <tag k="network" v="lwn"/>
+    <tag k="note" v="abgeschlossen (Dez. 2012 by cycling_zno)"/>
+    <tag k="operator" v="Gemeinde Eckental"/>
+    <tag k="osmc:status" v="complete"/>
+    <tag k="osmc:symbol" v="red:red:red_rectangle:5:white"/>
+    <tag k="route" v="hiking"/>
+    <tag k="symbol" v="Weiße 5 auf rotem Grund"/>
+    <tag k="type" v="route"/>
+    <tag k="wiki:symbol" v="Weise5_auf_rotem_rechteck.png"/>
+  </relation>
+  <relation id="4581">
+    <tag k="name" v="Erlangen-Höchstadt Radfernwanderweg D"/>
+    <tag k="network" v="lcn"/>
+    <tag k="ref" v="ERH D"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="4584">
+    <tag k="description" v="[BNF 80001] Variante Nürnberg Wöhrderwiese"/>
+    <tag k="name" v="Fünf-Flüsse-Radweg (03)"/>
+    <tag k="network" v="lcn"/>
+    <tag k="note" v="comleted by cycling_zno Variante von 5F Haupt Relation 2841"/>
+    <tag k="rcn" v="yes"/>
+    <tag k="rcn_ref" v="5F"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+    <tag k="wiki:symbol" v="Fünf-flüsse-radweg-logo.jpg"/>
+    <tag k="wikidata" v="Q16548583"/>
+    <tag k="wikipedia" v="de:5-Flüsse-Radweg"/>
+  </relation>
+  <relation id="4595">
+    <tag k="description" v="[Weg 1003a] Jakobsweg von Hof über Marktschorgast, Bayreuth, Creußen, Pegnitz und Gräfenberg nach Nürnberg."/>
+    <tag k="distance" v="135"/>
+    <tag k="int_name" v="Camino de Santiago"/>
+    <tag k="name" v="Jakobsweg Hof-Hiltpoltstein"/>
+    <tag k="network" v="nwn"/>
+    <tag k="operator" v="Fränkische St. Jakobusgesellschaft"/>
+    <tag k="osmc:symbol" v="blue:blue:shell_modern"/>
+    <tag k="route" v="hiking"/>
+    <tag k="symbol" v="Jakobsmuschel"/>
+    <tag k="type" v="route"/>
+    <tag k="wiki:symbol" v="Symbol_Jakobsweg.png"/>
+    <tag k="wikidata" v="Q41150"/>
+    <tag k="wikipedia" v="de:Jakobsweg"/>
+  </relation>
+  <relation id="4698">
+    <tag k="name" v="Wohnheim Meitnerweg"/>
+    <tag k="type" v="site"/>
+  </relation>
+  <relation id="4747">
+    <tag k="description" v="von Rüdesheim am Rhein bis Tann in der Rhön"/>
+    <tag k="name" v="Hessischer Radfernweg R3"/>
+    <tag k="network" v="rcn"/>
+    <tag k="osmc:symbol" v="green:white:R3:green"/>
+    <tag k="ref" v="R3"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="superroute"/>
+    <tag k="website" v="https://radroutenplaner.hessen.de/themenrouten/hessischer-radfernweg-r-3/"/>
+    <tag k="wikidata" v="Q1615942"/>
+    <tag k="wikipedia" v="de:Hessischer Radfernweg R3"/>
+  </relation>
+  <relation id="4787">
+    <tag k="ascent" v="323"/>
+    <tag k="descent" v="323"/>
+    <tag k="distance" v="28"/>
+    <tag k="name" v="Feininger-Radweg"/>
+    <tag k="network" v="lcn"/>
+    <tag k="ref" v="FEI"/>
+    <tag k="roundtrip" v="yes"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="symbol" v="Radfahrer-Symbol über gelben Balken"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://www.weimarer-land-tourismus.de/de/aktiv/radfahren/feininger-radweg/"/>
+    <tag k="wikidata" v="Q1319317"/>
+    <tag k="wikipedia" v="de:Feininger-Radweg"/>
+  </relation>
+  <relation id="5195">
+    <tag k="distance" v="55"/>
+    <tag k="name" v="Chattengau-Fulda-Weg"/>
+    <tag k="network" v="rcn"/>
+    <tag k="ref" v="R12"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://www.naturpark-habichtswald.de/media/touren/r12-chattengau-fulda-radweg#/article/310e1ce7-b257-40ce-bcb7-d8c3f1e1dc91"/>
+    <tag k="wikivoyage:de" v="https://de.wikivoyage.org/wiki/Chattengau-Fulda-Weg"/>
+  </relation>
+  <relation id="5545">
+    <tag k="description" v="[LOC 34104] Weißenohe - Burgstall - Weißenohe"/>
+    <tag k="distance" v="5.4 km"/>
+    <tag k="from" v="Weißenohe"/>
+    <tag k="name" v="Weißenoher Blaurautenweg"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="nicht bekannt"/>
+    <tag k="operator:en" v="unknown"/>
+    <tag k="osmc:name" v="Weißenoher Blaurautenweg"/>
+    <tag k="osmc:status" v="complete"/>
+    <tag k="osmc:status:note" v="abgeschlossen (Feb. 2013 by cycling_zno)"/>
+    <tag k="osmc:symbol" v="blue:white:blue_diamond"/>
+    <tag k="roundtrip" v="yes"/>
+    <tag k="route" v="hiking"/>
+    <tag k="symbol" v="Blaue Raute auf weißem Hintergrund"/>
+    <tag k="to" v="Weißenohe"/>
+    <tag k="type" v="route"/>
+    <tag k="via" v="Burgstall"/>
+    <tag k="wiki:symbol" v="Raute_Blau.png"/>
+  </relation>
+  <relation id="5547">
+    <tag k="description" v="[LOC 34105] Weissenohe - Katzenkeller - Weissenohe"/>
+    <tag k="distance" v="3.4 km"/>
+    <tag k="name" v="Weißenoher Gelbrautenweg"/>
+    <tag k="network" v="lwn"/>
+    <tag k="note" v="abgeschlossen (Feb. 2013 by cycling_zno)"/>
+    <tag k="operator" v="nicht bekannt"/>
+    <tag k="osmc:status" v="complete"/>
+    <tag k="osmc:symbol" v="yellow:white:yellow_diamond"/>
+    <tag k="route" v="hiking"/>
+    <tag k="symbol" v="Gelbe Raute auf weißem Grund"/>
+    <tag k="type" v="route"/>
+    <tag k="wiki:symbol" v="Raute_Gelb.png"/>
+  </relation>
+  <relation id="5610">
+    <tag k="description" v="[LOC 34102] Weißenohe - Lillingbrunnen - Weißenohe"/>
+    <tag k="distance" v="7.4"/>
+    <tag k="from" v="Weißenohe"/>
+    <tag k="name" v="Weißenoher Gelbringweg"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="nicht bekannt"/>
+    <tag k="operator:en" v="unknown"/>
+    <tag k="osmc:name" v="Weißenoher Gelbringweg"/>
+    <tag k="osmc:status" v="complete"/>
+    <tag k="osmc:status:note" v="abgeschlossen (Feb. 2013 by cycling_zno)"/>
+    <tag k="osmc:symbol" v="yellow:white:yellow_circle"/>
+    <tag k="roundtrip" v="yes"/>
+    <tag k="route" v="hiking"/>
+    <tag k="symbol" v="Gelber Ring auf weißem Grund"/>
+    <tag k="to" v="Weißenohe"/>
+    <tag k="type" v="route"/>
+    <tag k="via" v="Lillingbrunnen"/>
+    <tag k="wiki:symbol" v="Ring_Gelb.png"/>
+  </relation>
+  <relation id="5623">
+    <tag k="description" v="[LOC 34106] Weißenohe - Sollenberger Lohe - Weißenohe"/>
+    <tag k="distance" v="5"/>
+    <tag k="from" v="Weißenohe"/>
+    <tag k="name" v="Weißenoher Grünrautenweg"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="nicht bekannt"/>
+    <tag k="operator:en" v="unknown"/>
+    <tag k="osmc:name" v="Weißenoher Grünrautenweg"/>
+    <tag k="osmc:status" v="complete"/>
+    <tag k="osmc:status:note" v="abgeschlossen (Feb. 2013 by cycling_zno)"/>
+    <tag k="osmc:symbol" v="green:white:green_diamond"/>
+    <tag k="roundtrip" v="yes"/>
+    <tag k="route" v="hiking"/>
+    <tag k="symbol" v="Grüne Raute auf weißem Hintergrund"/>
+    <tag k="to" v="Weißenohe"/>
+    <tag k="type" v="route"/>
+    <tag k="via" v="Sollenberger Lohe"/>
+    <tag k="wiki:symbol" v="Raute_Grün.png"/>
+  </relation>
+  <relation id="5624">
+    <tag k="description" v="[LOC 34108]"/>
+    <tag k="disused" v="yes"/>
+    <tag k="name" v="Weißenoher Wanderweg No.6"/>
+    <tag k="network" v="lwn"/>
+    <tag k="note" v="Weg wahrscheinlich aufgelassen, kein Info im BayernAtlas gefunden"/>
+    <tag k="operator" v="nicht bekannt"/>
+    <tag k="osmc:status" v="FIXME"/>
+    <tag k="osmc:symbol" v="green:green::6:white"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+    <tag k="wiki:symbol" v="Weise6 auf gruenem rechteck.png"/>
+  </relation>
+  <relation id="5645">
+    <tag k="complete" v="yes"/>
+    <tag k="description" v="Der radweg stellt eine Querverbindung über die Alb von der Regnitz in Erlangen zur Pegnitz in Neuhaus an der Pegnitz dar."/>
+    <tag k="distance" v="67"/>
+    <tag k="from" v="Erlangen"/>
+    <tag k="name" v="Erlangen-Pegnitztal-Radweg"/>
+    <tag k="network" v="rcn"/>
+    <tag k="ref" v="EP"/>
+    <tag k="roundtrip" v="no"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="symbol" v="weißer Hintergrund mit den großen, grünen Buchstaben EP und kleiner, grüner Schrift Erlangen Pegnitz Radweg"/>
+    <tag k="to" v="Neuhaus a. d. Pegnitz"/>
+    <tag k="type" v="route"/>
+    <tag k="url" v="https://www.radroutenplaner-bayern.de/routen/erlangen-pegnitztal-radweg/"/>
+    <tag k="website" v="https://radlland-bayern.de/routen/erlangen-pegnitztal-radweg/"/>
+  </relation>
+  <relation id="5646">
+    <tag k="description" v="Drei-Täler-Tour"/>
+    <tag k="name" v="FO12 Radrundweg"/>
+    <tag k="network" v="lcn"/>
+    <tag k="operator" v="Landkreis Forchheim"/>
+    <tag k="ref" v="FO 12"/>
+    <tag k="roundtrip" v="yes"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="5648">
+    <tag k="name" v="Gräfenberg Schnaittachtal Radweg"/>
+    <tag k="network" v="rcn"/>
+    <tag k="ref" v="GS"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="5650">
+    <tag k="description" v="[Weg 01025] Zielwanderweg: Kleinsendelbach - Unterlindelbach - Gräfenberg - Hiltpoltstein"/>
+    <tag k="distance" v="20.9"/>
+    <tag k="from" v="Kleinsendelbach"/>
+    <tag k="name" v="Wanderweg Kleinsendelbach - Hiltpoltstein"/>
+    <tag k="network" v="rwn"/>
+    <tag k="operator" v="nicht bekannt"/>
+    <tag k="operator:en" v="unknown"/>
+    <tag k="osmc:name" v="Wanderweg Kleinsendelbach - Hiltpoltstein"/>
+    <tag k="osmc:status" v="complete"/>
+    <tag k="osmc:status:note" v="geprüft (März 2015, by cycling_zno)"/>
+    <tag k="osmc:symbol" v="blue:white:blue_bar"/>
+    <tag k="route" v="hiking"/>
+    <tag k="state" v="inuse"/>
+    <tag k="symbol" v="Blauer Balken auf weißem Grund"/>
+    <tag k="to" v="Hiltpoltstein"/>
+    <tag k="type" v="route"/>
+    <tag k="wiki:symbol" v="Blue bar.png"/>
+  </relation>
+  <relation id="5732">
+    <tag k="name" v="Petronella-Rhein-Radweg"/>
+    <tag k="network" v="lcn"/>
+    <tag k="osmc:symbol" v="green:green:white_bowl"/>
+    <tag k="ref" v="PET"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="symbol" v="Ein grünes Quadrat, darauf in Weiß ein Fahrrad über einem Springbrunnen."/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://www.pfalz.de/freizeit-und-erleben/petronella-rhein-radweg"/>
+  </relation>
+  <relation id="6102">
+    <tag k="name" v="Spreeradweg"/>
+    <tag k="network" v="rcn"/>
+    <tag k="ref" v="SPR"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="superroute"/>
+    <tag k="website" v="http://www.spreeradweg.de"/>
+    <tag k="wikidata" v="Q1567367"/>
+    <tag k="wikipedia" v="de:Spreeradweg"/>
+  </relation>
+  <relation id="6141">
+    <tag k="name" v="GrünGürtel-Radrundweg Frankfurt"/>
+    <tag k="network" v="lcn"/>
+    <tag k="ref" v="GG"/>
+    <tag k="roundtrip" v="yes"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="symbol:de" v="Fahrrad auf gelbem Kreis vor grünem Hintergrund, darunter Text &quot;GrünGürtel&quot;"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://radroutenplaner.hessen.de/themenrouten/gruenguertel-radrundweg/"/>
+  </relation>
+  <relation id="7018">
+    <tag k="distance" v="137"/>
+    <tag k="name" v="Burgenweg"/>
+    <tag k="network" v="rwn"/>
+    <tag k="note" v="Kulturhistorischer Wanderweg"/>
+    <tag k="osmc:symbol" v="blue:white:blue_cross"/>
+    <tag k="ref" v="blaues kreuz auf weißem grund"/>
+    <tag k="route" v="hiking"/>
+    <tag k="symbol" v="blaues Kreuz auf weißem Grund"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://www.frankentourismus.de/wege/burgenweg-der_kulturhistorisch-387/"/>
+    <tag k="wiki:symbol" v="Burgenweg.svg"/>
+  </relation>
+  <relation id="7277">
+    <tag k="description" v="Von den Quellen des Weißen Mains am Ochsenkopf bei Bischofsgrün und des Roten Mains in Creußen (Kulmbach zum Main) bis zur Mündung in den Rhein bei Mainz"/>
+    <tag k="distance" v="599"/>
+    <tag k="name" v="Main-Radweg"/>
+    <tag k="network" v="rcn"/>
+    <tag k="operator" v="Tourismusverband Franken e.V."/>
+    <tag k="osmc:symbol" v="green:green::MR:blue"/>
+    <tag k="ref" v="Main"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="superroute"/>
+    <tag k="website" v="https://www.mainradweg.com/"/>
+    <tag k="wikidata" v="Q1885499"/>
+    <tag k="wikipedia" v="de:Main-Radweg"/>
+  </relation>
+  <relation id="7311">
+    <tag k="description" v="Wanderweg im Frankenwald"/>
+    <tag k="distance" v="16.5"/>
+    <tag k="name" v="Mühlenweg"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="Frankenwaldverein e. V."/>
+    <tag k="osmc:symbol" v="green:white::green_wheel"/>
+    <tag k="roundtrip" v="yes"/>
+    <tag k="route" v="hiking"/>
+    <tag k="symbol" v="grünes Mühlenrad auf weißem Grund"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://module.tourinfra.com/fwv/details.php?id=1282"/>
+    <tag k="wiki:symbol" v="Muehlenweg.svg"/>
+  </relation>
+  <relation id="7655">
+    <tag k="distance" v="160"/>
+    <tag k="fixme" v="Abschnitt Rothenburg-Guntenhausen überprüfen, note anpassen."/>
+    <tag k="from" v="Rothenburg ob der Tauber"/>
+    <tag k="name" v="Altmühltal-Radweg"/>
+    <tag k="network" v="rcn"/>
+    <tag k="note" v="Auf der Website zwei unterschiedliche Längenangaben: 166/160 km. Die dortige Route umfasst nur den Abschnitt Gunzenhausen-Kehlheim, ausgeschildert scheint dennoch ab Rothenburg zu sein."/>
+    <tag k="operator" v="Naturpark Altmühltal"/>
+    <tag k="operator:wikidata" v="Q49412"/>
+    <tag k="osmc:status" v="complete"/>
+    <tag k="osmc:symbol" v="blue:yellow:green_corner_left:Alt:blue"/>
+    <tag k="ref" v="Alt"/>
+    <tag k="roundtrip" v="no"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="to" v="Kelheim"/>
+    <tag k="type" v="route"/>
+    <tag k="url" v="https://www.naturpark-altmuehltal.de/radfahren/radwege/altmuehltal-radweg-166/"/>
+    <tag k="wiki:symbol" v="https://de.wikipedia.org/wiki/Datei:Altm%C3%BChltalradweg_Logo.svg"/>
+    <tag k="wikidata" v="Q442954"/>
+    <tag k="wikipedia" v="de:Altmühltalradweg"/>
+  </relation>
+  <relation id="7901">
+    <tag k="description" v="[FAV 030] Nürnberg Erlenstegen – Pruihausen (Gde. Königstein, Lkr. Amberg-Sulzbach)"/>
+    <tag k="distance" v="56.6"/>
+    <tag k="from" v="Nürnberg"/>
+    <tag k="name" v="Alb-Quer-Weg"/>
+    <tag k="network" v="rwn"/>
+    <tag k="note" v="completed by cycling_zno"/>
+    <tag k="operator" v="Fränkischer Albverein"/>
+    <tag k="osmc:status" v="complete"/>
+    <tag k="osmc:symbol" v="red:white:red_x"/>
+    <tag k="route" v="hiking"/>
+    <tag k="symbol" v="Rotes Andreaskreuz auf weißem Grund"/>
+    <tag k="to" v="Pruihausen"/>
+    <tag k="type" v="route"/>
+    <tag k="wiki:symbol" v="Kreuz_liegend_Rot.png"/>
+    <tag k="wikidata" v="Q105994825"/>
+  </relation>
+  <relation id="7930">
+    <tag k="description" v="[FAV 156] Behringersdorf, Bhf. – Heroldsberg (Lkr. Nürnberger Land), Bhf."/>
+    <tag k="distance" v="9.3"/>
+    <tag k="name" v="Wanderweg Behringersdorf-Heroldsberg"/>
+    <tag k="network" v="rwn"/>
+    <tag k="note" v="completed by cycling_zno"/>
+    <tag k="operator" v="Fränkischer Albverein"/>
+    <tag k="osmc:status" v="complete"/>
+    <tag k="osmc:symbol" v="green:white:green_bar"/>
+    <tag k="route" v="hiking"/>
+    <tag k="symbol" v="Grüner Balken auf weißem Grund"/>
+    <tag k="type" v="route"/>
+    <tag k="wiki:symbol" v="Symbol_E10.png"/>
+  </relation>
+  <relation id="7933">
+    <tag k="description" v="Rund um Röthenbach"/>
+    <tag k="distance" v="45"/>
+    <tag k="name" v="Frankenalb 19: Radwanderweg"/>
+    <tag k="network" v="lcn"/>
+    <tag k="ref" v="FA 19"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="tcn" v="yes"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="8028">
+    <tag k="description:de" v="Grüner Punkt auf weißem Grund"/>
+    <tag k="name" v="Rundwanderweg Bischofswerda-Klosterberg."/>
+    <tag k="network" v="lwn"/>
+    <tag k="note" v="Grüner Punkt"/>
+    <tag k="osmc:symbol" v="green:white:green_dot"/>
+    <tag k="route" v="hiking"/>
+    <tag k="symbol" v="Grüner Punkt auf weißem Grund"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="8029">
+    <tag k="complete" v="yes"/>
+    <tag k="description" v="Rundweg Meißen - Dresdner Heide - Großer Winterberg - Großer Zirnstein - Tharanter Wald - Meißen"/>
+    <tag k="distance" v="230"/>
+    <tag k="name" v="Rundweg Roter Punkt (Meißen - Schmilka)"/>
+    <tag k="network" v="rwn"/>
+    <tag k="note" v="sollte aufgeteilt werden und Teilrelation in Superrelation"/>
+    <tag k="osmc:symbol" v="red:white:red_dot"/>
+    <tag k="roundtrip" v="yes"/>
+    <tag k="route" v="hiking"/>
+    <tag k="symbol" v="red dot on white ground"/>
+    <tag k="symbol:de" v="Roter Punkt auf weißem Grund"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="8154">
+    <tag k="description" v="[LOC 34101] Weißenohe - Gräfenberg - Weißenohe"/>
+    <tag k="distance" v="6.4 km"/>
+    <tag k="from" v="Weißenohe"/>
+    <tag k="name" v="Kalkach-Panoramaweg"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="nicht bekannt"/>
+    <tag k="operator:en" v="unknown"/>
+    <tag k="osmc:name" v="Kalkach-Panoramaweg"/>
+    <tag k="osmc:status" v="complete"/>
+    <tag k="osmc:status:note" v="abgeschlossen (Feb. 2013 by cycling_zno)"/>
+    <tag k="osmc:symbol" v="blue:white:blue_circle"/>
+    <tag k="ref" v="LOC 34101"/>
+    <tag k="route" v="hiking"/>
+    <tag k="symbol" v="blauer Ring auf weißem Grund"/>
+    <tag k="to" v="Weißenohe"/>
+    <tag k="type" v="route"/>
+    <tag k="via" v="Gräfenberg"/>
+    <tag k="wiki:symbol" v="Ring_Blau.png"/>
+  </relation>
+  <relation id="8180">
+    <tag k="description" v="Brauereitour"/>
+    <tag k="lcn" v="yes"/>
+    <tag k="name" v="FO7 Radrundweg"/>
+    <tag k="network" v="lcn"/>
+    <tag k="operator" v="Landkreis Forchheim"/>
+    <tag k="ref" v="FO 7"/>
+    <tag k="roundtrip" v="yes"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="8260">
+    <tag k="description" v="[LOC 34103] Weißenohe - Teufelstisch - Teufelsfinger - Weißenohe"/>
+    <tag k="distance" v="5.1"/>
+    <tag k="from" v="Weißenohe"/>
+    <tag k="name" v="Teufelsweg"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="nicht bekannt"/>
+    <tag k="operator:en" v="unknown"/>
+    <tag k="osmc:name" v="Teufelsweg"/>
+    <tag k="osmc:status" v="complete"/>
+    <tag k="osmc:symbol" v="green:white:green_circle"/>
+    <tag k="roundtrip" v="yes"/>
+    <tag k="route" v="hiking"/>
+    <tag k="symbol" v="grüner Ring auf weißem Hintergrund"/>
+    <tag k="to" v="Weißenohe"/>
+    <tag k="type" v="route"/>
+    <tag k="via" v="Teufelstisch; Teufelsfinger"/>
+    <tag k="wiki:symbol" v="Ring_Grün.png"/>
+  </relation>
+  <relation id="8300">
+    <tag k="ascent" v="2100"/>
+    <tag k="descent" v="2416"/>
+    <tag k="distance" v="213.4"/>
+    <tag k="fixme" v="Hohenlohe-Ostalb sowie Alb-Neckar-Radweg werden im Frühjahr 2023 zum Württemberger Tälerradweg zusammengelegt und sind dann nicht mehr ausgeschildert. https://www.schwaebischealb.de/rad/wuerttemberger-taelerradweg"/>
+    <tag k="from" v="Neckarsulm"/>
+    <tag k="name" v="Alb-Neckar-Radweg"/>
+    <tag k="network" v="rcn"/>
+    <tag k="operator" v="Tourismus Marketing GmbH Baden-Württemberg"/>
+    <tag k="roundtrip" v="no"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="state" v="disused"/>
+    <tag k="to" v="Ulm"/>
+    <tag k="type" v="route"/>
+    <tag k="url" v="http://www.tourismus-bw.de/Natur/Radfahren-in-Baden-Wuerttemberg/Landesradfernwege/Alb-Neckar-Radweg"/>
+    <tag k="wikidata" v="Q23787149"/>
+  </relation>
+  <relation id="8527">
+    <tag k="distance" v="56"/>
+    <tag k="name" v="Rodach-Itzgrund-Radweg"/>
+    <tag k="network" v="rcn"/>
+    <tag k="operator" v="bayerninfo.de"/>
+    <tag k="ref" v="RI"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://radlland-bayern.de/routen/rodach-itzgrund-radweg/#"/>
+  </relation>
+  <relation id="8553">
+    <tag k="description" v="Von beiden Quellen der Werra Fehrenbach bzw Siegmundsburg bis zur Mündung in die Weser bei Hann. Münden"/>
+    <tag k="fixme" v="Routenführung in Hildburghausen unklar, tatsächliche Routenführung müßte vor Ort überprüft werden. (s.a. Changesetdiskussion 153568293)"/>
+    <tag k="from" v="Neuhaus am Rennweg"/>
+    <tag k="name" v="Werratal-Radweg"/>
+    <tag k="network" v="rcn"/>
+    <tag k="note" v="2026-3-26: in Abstimmung mit AGFK Thüringen die Relation in Meinigen auf Nachtigallenstraße verlegt"/>
+    <tag k="ref" v="WERRA"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="to" v="Hann. Münden"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://www.werratal.de/radeln/werratal-radweg/"/>
+    <tag k="wikidata" v="Q2563316"/>
+    <tag k="wikipedia" v="de:Werratal-Radweg"/>
+  </relation>
+  <relation id="8868">
+    <tag k="name" v="Unstrutradweg"/>
+    <tag k="network" v="rcn"/>
+    <tag k="ref" v="Uns"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://www.unstrutradweg.de"/>
+    <tag k="wikidata" v="Q1323775"/>
+  </relation>
+  <relation id="9030">
+    <tag k="distance" v="160"/>
+    <tag k="name" v="Berliner Mauerweg"/>
+    <tag k="network" v="rcn"/>
+    <tag k="operator" v="Senatsverwaltung für Stadtentwicklung Berlin"/>
+    <tag k="ref" v="Mau"/>
+    <tag k="roundtrip" v="yes"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://www.stiftung-berliner-mauer.de/de/stiftung/karte-der-erinnerungsorte"/>
+    <tag k="wikidata" v="Q20827135"/>
+    <tag k="wikipedia" v="de:Berliner Mauerweg"/>
+  </relation>
+  <relation id="9269">
+    <tag k="name" v="Großdeubener Weg"/>
+    <tag k="type" v="street"/>
+  </relation>
+  <relation id="9354">
+    <tag k="name" v="Heinrich-Mann-Weg"/>
+    <tag k="type" v="street"/>
+  </relation>
+  <relation id="9420">
+    <tag k="name" v="Hohenzollern-Weg Abschnitt Tuttlingen-Rottenburg"/>
+    <tag k="network" v="rcn"/>
+    <tag k="note" v="nicht mehr beschildert"/>
+    <tag k="ref" v="Hz"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="9442">
+    <tag k="distance" v="44"/>
+    <tag k="from" v="Laupen"/>
+    <tag k="name" v="Alter Bernerweg"/>
+    <tag k="name:de" v="Alter Bernerweg"/>
+    <tag k="name:fr" v="Route de l'ancien régime Bernois"/>
+    <tag k="network" v="rcn"/>
+    <tag k="operator" v="SchweizMobil"/>
+    <tag k="ref" v="34"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="stage" v="2"/>
+    <tag k="to" v="Burgdorf (Kirchberg)"/>
+    <tag k="type" v="route"/>
+    <tag k="url" v="https://www.schweizmobil.ch/de/veloland/etappe34.02"/>
+  </relation>
+  <relation id="9564">
+    <tag k="name" v="Weinbergweg"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="9697">
+    <tag k="name" v="D12 Oder-Neiße-Radweg"/>
+    <tag k="network" v="ncn"/>
+    <tag k="note:de" v="Änderungen bitte nur noch in den einzelnen Unterrelationen durchführen"/>
+    <tag k="ref" v="D12"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="superroute"/>
+    <tag k="website" v="http://www.oder-neisse-radweg.de/"/>
+    <tag k="wikidata" v="Q159890"/>
+    <tag k="wikipedia" v="de:Oder-Neiße-Radweg (D12)"/>
+  </relation>
+  <relation id="9862">
+    <tag k="description" v="von Kassel (Herkules) nach Eisenach (Wartburg)"/>
+    <tag k="distance" v="110"/>
+    <tag k="name" v="Herkules-Wartburg-Radweg"/>
+    <tag k="network" v="rcn"/>
+    <tag k="ref" v="HW"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="source" v="https://radroutenplaner.hessen.de/map?info=2&amp;id=113&amp;link=https://radroutenplaner.hessen.de/themenrouten/herkules-wartburg-radwanderweg/"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="http://www.herkules-wartburg-radweg.de"/>
+    <tag k="wikidata" v="Q1610074"/>
+    <tag k="wikipedia" v="de:Herkules-Wartburg-Radweg"/>
+  </relation>
+  <relation id="9868">
+    <tag k="name" v="Bornweg"/>
+    <tag k="type" v="street"/>
+  </relation>
+  <relation id="9872">
+    <tag k="name" v="Flachsthumweg"/>
+    <tag k="type" v="street"/>
+  </relation>
+  <relation id="9940">
+    <tag k="description" v="Von Dornröschen zu den Nibelungen - von Bad Karlshafen/Weser bis Hirschhorn/Neckar"/>
+    <tag k="from" v="Hirschhorn"/>
+    <tag k="name" v="Hessischer Radfernweg R4"/>
+    <tag k="network" v="rcn"/>
+    <tag k="osmc:symbol" v="green:white:::R4:green"/>
+    <tag k="ref" v="R4"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="to" v="Bad Karlshafen"/>
+    <tag k="type" v="route"/>
+    <tag k="via" v="Beerfelden;Erbach;Michelstadt;Höchst;Otzberg;Groß-Umstadt;Babenhausen;Rodgau;Maintal;Florstadt;Nidda;Schotten;Ulrichstein;Bad Zwesten;Borken;Fritzlar;Wolfhagen;Hofgeismar;Alsfeld;Trendelburg"/>
+    <tag k="website" v="https://radroutenplaner.hessen.de/themenrouten/hessischer-radfernweg-r-4/"/>
+    <tag k="wiki:symbol" v="Hessischer_Radweg_R4.gif"/>
+    <tag k="wikidata" v="Q1615945"/>
+    <tag k="wikipedia" v="de:Hessischer Radfernweg R4"/>
+  </relation>
+  <relation id="10120">
+    <tag k="distance" v="11"/>
+    <tag k="name" v="Planetenweg"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="Landkreis Lichtenfels"/>
+    <tag k="osmc:name" v="Planetenweg"/>
+    <tag k="osmc:status" v="complete"/>
+    <tag k="osmc:symbol" v="blue:blue:white_circle"/>
+    <tag k="ref" v="PW"/>
+    <tag k="roundtrip" v="no"/>
+    <tag k="route" v="hiking"/>
+    <tag k="symbol" v="Weißer Ring auf blauem Hintergrund"/>
+    <tag k="to" v="Unnersdorf"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="10178">
+    <tag k="description" v="Von der Werra in die Rhön"/>
+    <tag k="distance" v="44"/>
+    <tag k="name" v="Feldatalradweg"/>
+    <tag k="network" v="rcn"/>
+    <tag k="ref" v="FEL"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://www.werratal.de/werratal_touren/feldatal-radweg/"/>
+    <tag k="wikidata" v="Q14515400"/>
+  </relation>
+  <relation id="10180">
+    <tag k="description" v="Freiburg - Hinterzarten - Hochfirst - Wutachschlucht - Blumberg - Engen - Singen - Konstanz"/>
+    <tag k="from" v="Freiburg"/>
+    <tag k="name" v="Querweg Freiburg-Bodensee"/>
+    <tag k="network" v="nwn"/>
+    <tag k="operator" v="Schwarzwaldverein"/>
+    <tag k="osmc:symbol" v="red:yellow:white_red_diamond"/>
+    <tag k="ref" v="QFB"/>
+    <tag k="route" v="hiking"/>
+    <tag k="symbol" v="Halb weiße, halb rote Raute auf gelbem Grund"/>
+    <tag k="to" v="Konstanz"/>
+    <tag k="type" v="superroute"/>
+    <tag k="wiki:symbol" v="Symbol_Querweg_Freiburg-Bodensee.png"/>
+    <tag k="wikidata" v="Q2254453"/>
+    <tag k="wikipedia" v="de:Schwarzwald-Querweg Freiburg–Bodensee"/>
+  </relation>
+  <relation id="10181">
+    <tag k="lcn" v="yes"/>
+    <tag k="name" v="ERH7 Radrundweg"/>
+    <tag k="network" v="lcn"/>
+    <tag k="note" v="Landkreis Erlangen-Höchstadt"/>
+    <tag k="ref" v="ERH 7"/>
+    <tag k="roundtrip" v="yes"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="10446">
+    <tag k="description" v="Kreen-Tour"/>
+    <tag k="distance" v="35"/>
+    <tag k="from" v="Forchheim"/>
+    <tag k="lcn" v="yes"/>
+    <tag k="lcn_ref" v="FO4"/>
+    <tag k="name" v="FO4 Radrundweg"/>
+    <tag k="network" v="lcn"/>
+    <tag k="operator" v="Landkreis Forchheim"/>
+    <tag k="ref" v="FO 4"/>
+    <tag k="roundtrip" v="yes"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="to" v="Forchheim"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://www.fraenkische-schweiz.com/detail/id=607d5aab1ddcd723918a4711"/>
+  </relation>
+  <relation id="10460">
+    <tag k="name" v="Dalziger Weg"/>
+    <tag k="type" v="street"/>
+  </relation>
+  <relation id="10522">
+    <tag k="description" v="Hetzleser-Berg-Tour"/>
+    <tag k="name" v="FO5 Radrundweg"/>
+    <tag k="network" v="lcn"/>
+    <tag k="operator" v="Landkreis Forchheim"/>
+    <tag k="ref" v="FO 5"/>
+    <tag k="roundtrip" v="yes"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="10659">
+    <tag k="colour" v="#00BFFF"/>
+    <tag k="description" v="Ringlinie (im Uhrzeigersinn)"/>
+    <tag k="from" v="August-Holweg-Platz"/>
+    <tag k="interval" v="10"/>
+    <tag k="interval:evening" v="15"/>
+    <tag k="interval:sunday" v="15"/>
+    <tag k="name" v="Bus 100: August-Holweg-Platz → August-Holweg-Platz"/>
+    <tag k="network" v="Großraum-Verkehr Hannover"/>
+    <tag k="network:short" v="GVH"/>
+    <tag k="network:short_name" v="GVH"/>
+    <tag k="network:wikidata" v="Q1549516"/>
+    <tag k="network:wikipedia" v="de:Großraum-Verkehr Hannover"/>
+    <tag k="operator" v="ÜSTRA Hannoversche Verkehrsbetriebe AG"/>
+    <tag k="public_transport:version" v="2"/>
+    <tag k="ref" v="100"/>
+    <tag k="route" v="bus"/>
+    <tag k="to" v="August-Holweg-Platz"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="10995">
+    <tag k="colour" v="#0000FF"/>
+    <tag k="description" v="Ringlinie (gegen Uhrzeigersinn)"/>
+    <tag k="from" v="August-Holweg-Platz"/>
+    <tag k="interval" v="10"/>
+    <tag k="interval:evening" v="15"/>
+    <tag k="interval:sunday" v="15"/>
+    <tag k="name" v="Bus 200: August-Holweg-Platz → August-Holweg-Platz"/>
+    <tag k="network" v="Großraum-Verkehr Hannover"/>
+    <tag k="network:short" v="GVH"/>
+    <tag k="network:wikidata" v="Q1549516"/>
+    <tag k="network:wikipedia" v="de:Großraum-Verkehr Hannover"/>
+    <tag k="operator" v="ÜSTRA Hannoversche Verkehrsbetriebe AG"/>
+    <tag k="public_transport:version" v="2"/>
+    <tag k="ref" v="200"/>
+    <tag k="route" v="bus"/>
+    <tag k="to" v="August-Holweg-Platz"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="11083">
+    <tag k="description" v="Lauenburg - Gifhorn - Wolfsburg - Braunschweig - Goslar - Harz - Duderstadt - Göttingen - Hannoversch Münden"/>
+    <tag k="name" v="Europäischer Fernwanderweg E6, Deutschland, Niedersachsen"/>
+    <tag k="name:de" v="Europäischer Fernwanderweg E6, Deutschland, Niedersachsen"/>
+    <tag k="name:en" v="European long distance path E6, Germany, Lower Saxony"/>
+    <tag k="network" v="iwn"/>
+    <tag k="operator" v="European Ramblers Association"/>
+    <tag k="operator:de" v="Europäische Wandervereinigung"/>
+    <tag k="osmc:symbol" v="black:black:white_x"/>
+    <tag k="ref" v="E6"/>
+    <tag k="roundtrip" v="no"/>
+    <tag k="route" v="hiking"/>
+    <tag k="symbol" v="Weißes Andreaskreuz auf schwarzem Grund"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://www.era-ewv-ferp.org/e-paths/e6/"/>
+    <tag k="wiki:symbol" v="Symbol_E1.png"/>
+    <tag k="wikidata" v="Q1377711"/>
+    <tag k="wikipedia" v="en:E6 European long distance path"/>
+  </relation>
+  <relation id="11822">
+    <tag k="name" v="Buchenweg"/>
+    <tag k="type" v="street"/>
+  </relation>
+  <relation id="11831">
+    <tag k="distance" v="25"/>
+    <tag k="from" v="Weißmainquelle"/>
+    <tag k="name" v="Mainweg Teil 1"/>
+    <tag k="network" v="nwn"/>
+    <tag k="operator" v="Fichtelgebirgsverein e.V."/>
+    <tag k="osmc:status" v="complete"/>
+    <tag k="osmc:symbol" v="blue:white::M:blue"/>
+    <tag k="ref" v="M"/>
+    <tag k="route" v="hiking"/>
+    <tag k="symbol" v="Blaues M auf weißem Hintergrund"/>
+    <tag k="to" v="Himmelkron"/>
+    <tag k="type" v="route"/>
+    <tag k="wiki:symbol" v="Mainwanderweg.svg"/>
+    <tag k="wikidata" v="Q106043610"/>
+  </relation>
+  <relation id="12186">
+    <tag k="name" v="Iller-Radweg"/>
+    <tag k="network" v="rcn"/>
+    <tag k="ref" v="ILL"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+    <tag k="url" v="https://www.radroutenplaner-bayern.de/routen/iller-radweg/"/>
+    <tag k="wikidata" v="Q1658771"/>
+    <tag k="wikipedia" v="de:Iller-Radweg"/>
+  </relation>
+  <relation id="12295">
+    <tag k="complete" v="yes"/>
+    <tag k="from" v="Zittau"/>
+    <tag k="name" v="Fernwanderweg Zittau – Wernigerode (Sachsen Ost)"/>
+    <tag k="network" v="nwn"/>
+    <tag k="network:type" v="nwn"/>
+    <tag k="operator" v="Landkreise"/>
+    <tag k="osmc:symbol" v="blue:white:blue_bar"/>
+    <tag k="ref" v="ZW"/>
+    <tag k="route" v="hiking"/>
+    <tag k="symbol" v="blauer Balken auf weißem Grund"/>
+    <tag k="to" v="Neuhermsdorf"/>
+    <tag k="type" v="route"/>
+    <tag k="via" v="Königstein"/>
+  </relation>
+  <relation id="12320">
+    <tag k="description" v="Rottenburg - Stuttgart-Bad Cannstatt"/>
+    <tag k="from" v="Rottenburg"/>
+    <tag k="name" v="Neckartal-Radweg Teil 2"/>
+    <tag k="network" v="rcn"/>
+    <tag k="operator" v="Tourismus BW"/>
+    <tag k="ref" v="Nt"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="section" v="2"/>
+    <tag k="to" v="Bad Cannstatt"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://www.neckartalradweg-bw.de"/>
+    <tag k="wikidata" v="Q1769622"/>
+    <tag k="wikipedia" v="de:Neckartal-Radweg"/>
+  </relation>
+  <relation id="12562">
+    <tag k="colour" v="#d3362d"/>
+    <tag k="distance" v="152"/>
+    <tag k="from" v="Hamburg"/>
+    <tag k="name" v="Radfernweg Hamburg-Bremen"/>
+    <tag k="network" v="rcn"/>
+    <tag k="operator" v="Arbeitsgemeinschaft Radfernweg Hamburg-Bremen"/>
+    <tag k="ref" v="HH-HB"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="to" v="Bremen"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://www.radfernweg-hamburg-bremen.de/"/>
+    <tag k="wikidata" v="Q2125615"/>
+    <tag k="wikipedia" v="de:Radfernweg Hamburg–Bremen"/>
+  </relation>
+  <relation id="12696">
+    <tag k="ascent" v="84"/>
+    <tag k="descent" v="502"/>
+    <tag k="description" v="Der Ahr-Radweg ist ein Radwanderweg, der von der Ahr-Quelle in Blankenheim (Eifel) entlang der Ahr bis zu ihrer Mündung in den Rhein bei Remagen-Kripp führt. Einige Abschnitte sind Bahntrassenradweg."/>
+    <tag k="description:de" v="Der Ahr-Radweg ist ein Radwanderweg, der von der Ahr-Quelle in Blankenheim (Eifel) entlang der Ahr bis zu ihrer Mündung in den Rhein bei Remagen-Kripp führt. Einige Abschnitte sind Bahntrassenradweg."/>
+    <tag k="description:en" v="The Ahr Cycle Path is a long-distance cycling route leading from the source of the Ahr in Blankenheim (Eifel) along the river to its mouth at the Rhine near Remagen-Kripp. Several sections follow converted former railway tracks with gentle gradients."/>
+    <tag k="description:fr" v="La véloroute de l'Ahr est un itinéraire cyclable reliant la source de l'Ahr à Blankenheim (Eifel) à son embouchure dans le Rhin près de Remagen-Kripp. Certains tronçons suivent d'anciennes voies ferrées réaménagées offrant un parcours agréable et plat."/>
+    <tag k="description:nl" v="De Ahr-fietsroute is een langeafstandsfietsroute die van de bron van de Ahr in Blankenheim (Eifel) langs de rivier naar de monding in de Rijn bij Remagen-Kripp loopt. Enkele delen zijn aangelegd op voormalige spoorlijnen met aangename hellingen."/>
+    <tag k="distance" v="77km"/>
+    <tag k="from" v="Blankenheim"/>
+    <tag k="name" v="Ahr-Radweg"/>
+    <tag k="network" v="rcn"/>
+    <tag k="ref" v="Ahr"/>
+    <tag k="roundtrip" v="no"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="to" v="Remagen"/>
+    <tag k="type" v="route"/>
+    <tag k="via" v="Ahrhütte;Ahrdorf;Dorsel;Müsch;Antweiler;Fuchshofen;Schuld;Insul;Dümpelfeld;Hönningen;Ahrbrück;Altenahr;Mayschoß;Rech;Dernau;Walporzheim;Ahrweiler;Bad Neuenahr;Heimersheim;Bad Bodendorf;Sinzig"/>
+    <tag k="website" v="https://www.ahrtal.com/de/ahrradweg"/>
+    <tag k="wikidata" v="Q402624"/>
+    <tag k="wikipedia" v="de:Ahr-Radweg"/>
+  </relation>
+  <relation id="12736">
+    <tag k="name" v="Pestalozziweg"/>
+    <tag k="route" v="road"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="12755">
+    <tag k="name" v="Gaubahnradweg"/>
+    <tag k="network" v="rcn"/>
+    <tag k="ref" v="Ga"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+    <tag k="url" v="https://radlland-bayern.de/routen/gaubahn-radweg/"/>
+    <tag k="wikidata" v="Q26836593"/>
+    <tag k="wikipedia" v="de:Gaubahn-Radweg"/>
+  </relation>
+  <relation id="12973">
+    <tag k="name" v="Rundweg 1 Oberreifenberg"/>
+    <tag k="network" v="lwn"/>
+    <tag k="roundtrip" v="yes"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="12974">
+    <tag k="name" v="Rundweg 2 Oberreifenberg"/>
+    <tag k="network" v="lwn"/>
+    <tag k="roundtrip" v="yes"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="13027">
+    <tag k="alt_name" v="Elster-Radroute"/>
+    <tag k="description" v="Der Elsterradweg führt entlang der Weißen Elster von Asch im Vogtland nach Halle an der Saale"/>
+    <tag k="distance" v="250"/>
+    <tag k="name" v="Elsterradweg"/>
+    <tag k="network" v="rcn"/>
+    <tag k="osmc:symbol" v="green:white:green_bar:ELST:green"/>
+    <tag k="ref" v="ELST"/>
+    <tag k="reg_ref" v="I-10"/>
+    <tag k="roundtrip" v="no"/>
+    <tag k="route_master" v="bicycle"/>
+    <tag k="type" v="route_master"/>
+    <tag k="website" v="http://www.elsterradweg.de"/>
+    <tag k="wiki:symbol" v="Signet_Elster_Radweg.png"/>
+    <tag k="wikidata" v="Q1333876"/>
+    <tag k="wikipedia" v="de:Elster-Radweg"/>
+  </relation>
+  <relation id="13132">
+    <tag k="description" v="Umrundet den Bodensee in 8 Etappen"/>
+    <tag k="distance" v="260"/>
+    <tag k="name" v="Bodensee-Radweg"/>
+    <tag k="network" v="icn"/>
+    <tag k="note" v="International relation containing multiple relations, please do not add ways"/>
+    <tag k="operator" v="Arbeitsgemeinschaft Bodensee-Radweg"/>
+    <tag k="ref" v="BSR"/>
+    <tag k="roundtrip" v="yes"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="symbol" v="Weißes Schild mit schwarzem Rad, bei dem das Hinterrad blau gefüllt ist"/>
+    <tag k="type" v="superroute"/>
+    <tag k="website" v="https://www.bodensee-radweg.de"/>
+    <tag k="wiki:symbol" v="File:Symbol_Bodenseeradweg.svg"/>
+    <tag k="wikidata" v="Q889682"/>
+    <tag k="wikipedia" v="de:Bodensee-Radweg"/>
+  </relation>
+  <relation id="13165">
+    <tag k="description" v="Bad Schandau-Altendorf-Mittelndorf-Lichtenhain-Panoramaweg"/>
+    <tag k="name" v="Gelber Punkt, Panoramaweg"/>
+    <tag k="network" v="lwn"/>
+    <tag k="osmc:symbol" v="yellow:white:yellow_dot"/>
+    <tag k="route" v="hiking"/>
+    <tag k="symbol" v="Gelber Punkt auf weißem Grund"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="13404">
+    <tag k="description" v="Rur-Quelle bei Venn (Belgien) Aussichtsplattform: Signal de Botrang bis zur Maasmündung in Roermond (Niederlande)"/>
+    <tag k="distance" v="180"/>
+    <tag k="from" v="Signal de Botrang bei Venn (Belgien)"/>
+    <tag k="name" v="RurUfer-Radweg"/>
+    <tag k="name:de" v="RurUfer-Radweg"/>
+    <tag k="name:nl" v="Roerfietspad"/>
+    <tag k="network" v="rcn"/>
+    <tag k="ref" v="Rur"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="to" v="Maasmündung in Roermond (Niederlande)"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://www.rurufer-radweg.de/"/>
+    <tag k="wikidata" v="Q2176751"/>
+    <tag k="wikipedia" v="de:RurUfer-Radweg"/>
+  </relation>
+  <relation id="13575">
+    <tag k="lwn" v="Stemwede"/>
+    <tag k="name" v="Rundwanderweg Oppenweher Moor I"/>
+    <tag k="network" v="lwn"/>
+    <tag k="osmc:symbol" v="black:black::I:white"/>
+    <tag k="ref" v="I-OM"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="13827">
+    <tag k="distance" v="47"/>
+    <tag k="from" v="Oranienburg, Ortsteil Friedrichsthal"/>
+    <tag k="name" v="Löwenberger-Land-Radweg"/>
+    <tag k="network" v="lcn"/>
+    <tag k="note" v="Beschilderung innerhalb von Lindow fehlt."/>
+    <tag k="ref" v="LLW"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="symbol" v="Wappen der Gemeinde Löwenberger Land (farbig) mit Fahrrad-Symbol"/>
+    <tag k="to" v="Lindow"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://www.reiseland-brandenburg.de/poi/ruppiner-seenland/radtouren/loewenberger-land-radweg/"/>
+  </relation>
+  <relation id="14107">
+    <tag k="distance" v="4.7"/>
+    <tag k="name" v="Rundwanderweg 2: Buckel-Weg"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="Geo-Naturpark Bergstraße-Odenwald"/>
+    <tag k="operator:wikidata" v="Q883865"/>
+    <tag k="osmc:symbol" v="yellow:black:yellow_circle:2:yellow"/>
+    <tag k="ref" v="2"/>
+    <tag k="roundtrip" v="yes"/>
+    <tag k="route" v="hiking"/>
+    <tag k="symbol" v="Gelbe 2 im gelben Kreis"/>
+    <tag k="type" v="route"/>
+    <tag k="wiki:symbol" v="Yellow 2 in yellow circle.svg"/>
+  </relation>
+  <relation id="14874">
+    <tag k="check_date:osmc:status" v="2023-03-19"/>
+    <tag k="distance" v="44"/>
+    <tag k="from" v="Berlin Pölnitzwiesen an der Stadtgrenze zu Zepernick"/>
+    <tag k="name" v="Nord-Süd-Weg"/>
+    <tag k="network" v="lwn"/>
+    <tag k="note" v="Im Bereich der Charite gibt es eine Umleitung, wegen längerer Bauarbeiten."/>
+    <tag k="operator" v="Senatsverwaltung für Umwelt, Mobilität, Verbraucher- und Klimaschutz"/>
+    <tag k="osmc:status" v="approved by BER319"/>
+    <tag k="osmc:symbol" v="green:green_round::5:black"/>
+    <tag k="ref" v="5"/>
+    <tag k="roundtrip" v="no"/>
+    <tag k="route" v="hiking"/>
+    <tag k="symbol" v="white bear in a green circle with 5"/>
+    <tag k="symbol:de" v="weißer Bär im grünen Kreis mit 5"/>
+    <tag k="to" v="Berlin Marienfelder Feldmark an der Stadtgrenze"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://www.berlin.de/sen/uvk/natur-und-gruen/landschaftsplanung/gruene-hauptwege/die-wege-im-ueberblick/artikel.930343.php"/>
+    <tag k="wikidata" v="Q17353899"/>
+    <tag k="wikipedia" v="de:Nord-Süd-Weg (Berlin)"/>
+  </relation>
+
+</osm>

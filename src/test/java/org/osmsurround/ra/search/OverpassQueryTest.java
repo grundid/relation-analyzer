@@ -10,7 +10,7 @@ public class OverpassQueryTest {
 	public void testNameOnly() throws Exception {
 		SearchModel searchModel = new SearchModel();
 		searchModel.setName("rhein.*radweg");
-		assertEquals("[out:xml][timeout:60];\nrelation\n[\"name\"~\"rhein.*radweg\",i]\n;\nout tags 500;",
+		assertEquals("[out:xml][timeout:60];\nrelation\n[\"name\"~\"rhein.*radweg\",i]\n;\nout count;\nout tags 100;",
 				new OverpassQuery(searchModel).getQuery());
 	}
 
@@ -25,7 +25,7 @@ public class OverpassQueryTest {
 		searchModel.setOperator("DB");
 		assertEquals("[out:xml][timeout:60];\nrelation\n" + "[\"type\"~\"^(route)\",i]\n" + "[\"name\"~\"rhein\",i]\n"
 				+ "[\"route\"~\"^(bic|foot)\",i]\n" + "[\"ref\"~\"^(E1)\",i]\n" + "[\"network\"~\"^(ncn)\",i]\n"
-				+ "[\"operator\"~\"^(DB)\",i]\n" + ";\nout tags 500;", new OverpassQuery(searchModel).getQuery());
+				+ "[\"operator\"~\"^(DB)\",i]\n" + ";\nout count;\nout tags 100;", new OverpassQuery(searchModel).getQuery());
 	}
 
 	@Test
@@ -34,7 +34,7 @@ public class OverpassQueryTest {
 		searchModel.setName("");
 		searchModel.setRoute("   ");
 		searchModel.setNetwork("ncn");
-		assertEquals("[out:xml][timeout:60];\nrelation\n[\"network\"~\"^(ncn)\",i]\n;\nout tags 500;",
+		assertEquals("[out:xml][timeout:60];\nrelation\n[\"network\"~\"^(ncn)\",i]\n;\nout count;\nout tags 100;",
 				new OverpassQuery(searchModel).getQuery());
 	}
 
@@ -42,7 +42,7 @@ public class OverpassQueryTest {
 	public void testInputPassedAsTyped() throws Exception {
 		SearchModel searchModel = new SearchModel();
 		searchModel.setName("st\\\\. \\\"x");
-		assertEquals("[out:xml][timeout:60];\nrelation\n[\"name\"~\"st\\\\. \\\"x\",i]\n;\nout tags 500;",
+		assertEquals("[out:xml][timeout:60];\nrelation\n[\"name\"~\"st\\\\. \\\"x\",i]\n;\nout count;\nout tags 100;",
 				new OverpassQuery(searchModel).getQuery());
 	}
 

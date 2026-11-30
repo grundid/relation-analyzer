@@ -15,7 +15,7 @@ public class OverpassQuery {
 		StringBuilder sb = new StringBuilder(HEADER);
 		for (SearchField field : fields)
 			sb.append(field.createFilter(field.getValue(searchModel))).append("\n");
-		sb.append(";\nout tags 500;");
+		sb.append(";\nout count;\nout tags ").append(SearchResult.MAX_DISPLAY_AMOUNT).append(";");
 		query = sb.toString();
 	}
 

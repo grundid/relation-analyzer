@@ -77,7 +77,9 @@ public class OverpassRelationSearchTest extends TestBase {
 		prepareResponse(searchModel, ResponseCreators.withResponse(new ClassPathResource(
 				"/overpass/search-rheinradweg.xml", ClassLoader.getSystemClassLoader()),
 				createHeaders(MediaType.APPLICATION_XML)));
-		List<Relation> relations = overpassRelationSearch.search(searchModel);
+		SearchResult result = overpassRelationSearch.search(searchModel);
+		assertEquals(44, result.getTotalAmount());
+		List<Relation> relations = result.getRelations();
 		assertEquals(44, relations.size());
 		for (int i = 1; i < relations.size(); i++)
 			assertTrue(relations.get(i - 1).getName().compareToIgnoreCase(relations.get(i).getName()) <= 0);
@@ -98,6 +100,18 @@ public class OverpassRelationSearchTest extends TestBase {
 			}
 		}
 		assertEquals(2, superroutes);
+	}
+
+	@Test
+	public void testSearchMoreThanDisplayed() throws Exception {
+		SearchModel searchModel = new SearchModel();
+		searchModel.setName("weg");
+		prepareResponse(searchModel, ResponseCreators.withResponse(new ClassPathResource("/overpass/search-weg.xml",
+				ClassLoader.getSystemClassLoader()), createHeaders(MediaType.APPLICATION_XML)));
+		SearchResult result = overpassRelationSearch.search(searchModel);
+		assertEquals(54815, result.getTotalAmount());
+		assertEquals(100, result.getDisplayAmount());
+		assertEquals(100, result.getRelations().size());
 	}
 
 	@Test

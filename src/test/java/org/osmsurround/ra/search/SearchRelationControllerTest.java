@@ -3,7 +3,6 @@ package org.osmsurround.ra.search;
 import static org.junit.Assert.*;
 
 import java.util.Collections;
-import java.util.List;
 
 import org.junit.Test;
 import org.osmsurround.ra.dao.Relation;
@@ -20,10 +19,10 @@ public class SearchRelationControllerTest {
 		ReflectionTestUtils.setField(controller, "relationSearch", new OverpassRelationSearch() {
 
 			@Override
-			public List<Relation> search(SearchModel searchModel) {
+			public SearchResult search(SearchModel searchModel) {
 				if (exception != null)
 					throw exception;
-				return Collections.singletonList(new Relation());
+				return new SearchResult(Collections.singletonList(new Relation()), 169237);
 			}
 		});
 		ReflectionTestUtils.setField(controller, "tagInfoService", new TagInfoService() {
@@ -41,7 +40,9 @@ public class SearchRelationControllerTest {
 	@Test
 	public void testResult() throws Exception {
 		ModelAndView modelAndView = search(null);
-		assertEquals(1, ((SearchResult)modelAndView.getModel().get("result")).getTotalAmount());
+		SearchResult result = (SearchResult)modelAndView.getModel().get("result");
+		assertEquals(169237, result.getTotalAmount());
+		assertEquals(1, result.getDisplayAmount());
 		assertNull(modelAndView.getModel().get("searchError"));
 	}
 
