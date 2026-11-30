@@ -8,4 +8,4 @@ services:
     ports:
       - 80:8080
     environment:
-      OVERPASS_URL: https://overpass-api.de/api/interpreter
+      OVERPASS_URL: ${OVERPASS_URL:-https://overpass-api.de/api/interpreter}

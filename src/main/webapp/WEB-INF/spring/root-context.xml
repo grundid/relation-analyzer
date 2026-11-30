@@ -40,6 +40,12 @@
 	</bean>
 
 	<bean id="restTemplate" class="org.springframework.web.client.RestTemplate">
+		<property name="requestFactory">
+			<bean class="org.springframework.http.client.SimpleClientHttpRequestFactory">
+				<property name="connectTimeout" value="10000" />
+				<property name="readTimeout" value="90000" />
+			</bean>
+		</property>
 	</bean>
 
 	<mvc:interceptors>

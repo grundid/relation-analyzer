@@ -4,10 +4,16 @@ on:
   push:
   pull_request:
   workflow_dispatch:
+    inputs:
+      overpass_url:
+        description: Overpass API interpreter URL to test against
+        default: https://mapeak.com/api/interpreter
 
 jobs:
   smoke-test:
     runs-on: ubuntu-latest
+    env:
+      OVERPASS_URL: ${{ inputs.overpass_url || 'https://mapeak.com/api/interpreter' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -17,10 +23,13 @@ jobs:
       - name: Only the analyzer runs
         run: test "$(docker compose config --services)" = "relation-analyzer"
 
+      - name: Overpass server in use
+        run: docker compose exec -T relation-analyzer sh -c 'echo "$OVERPASS_URL"' | tee /dev/stderr | grep -qx "$OVERPASS_URL"
+
       - name: Wait for Tomcat
         run: timeout 300 sh -c 'until curl -sf http://localhost/ >/dev/null; do sleep 5; done'
 
-      - name: Smoke test with the default Overpass server
+      - name: Smoke test with ${{ env.OVERPASS_URL }}
         run: src/test/smoke/smoke-test --base-url=http://localhost/
 
       - name: Smoke test with an unreachable Overpass server
