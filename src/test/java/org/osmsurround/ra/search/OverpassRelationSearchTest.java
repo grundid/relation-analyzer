@@ -115,6 +115,21 @@ public class OverpassRelationSearchTest extends TestBase {
 	}
 
 	@Test
+	public void testSearchNonAsciiWithoutCharset() throws Exception {
+		SearchModel searchModel = new SearchModel();
+		searchModel.setOperator("itc");
+		prepareResponse(searchModel, ResponseCreators.withResponse(new ClassPathResource("/overpass/search-itc.xml",
+				ClassLoader.getSystemClassLoader()), createHeaders(MediaType.valueOf("application/osm3s+xml"))));
+		SearchResult result = overpassRelationSearch.search(searchModel);
+		assertEquals(1884, result.getTotalAmount());
+		String name = null;
+		for (Relation relation : result.getRelations())
+			if (relation.getRelationId() == 1281833)
+				name = relation.getName();
+		assertEquals("דרך דיפנבייקר", name);
+	}
+
+	@Test
 	public void testInvalidPattern() throws Exception {
 		SearchModel searchModel = new SearchModel();
 		searchModel.setName("rhein");

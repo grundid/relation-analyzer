@@ -16,6 +16,7 @@
 				<bean
 					class="org.springframework.http.converter.xml.Jaxb2RootElementHttpMessageConverter" />
 				<bean class="org.springframework.http.converter.StringHttpMessageConverter" />
+				<bean class="org.springframework.http.converter.ByteArrayHttpMessageConverter" />
 			</list>
 		</property>
 	</bean>

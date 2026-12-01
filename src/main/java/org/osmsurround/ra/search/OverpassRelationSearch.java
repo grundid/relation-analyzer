@@ -1,6 +1,7 @@
 package org.osmsurround.ra.search;
 
 import java.io.StringReader;
+import java.nio.charset.Charset;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Comparator;
@@ -26,6 +27,7 @@ import org.springframework.web.util.HtmlUtils;
 @Service
 public class OverpassRelationSearch {
 
+	private static final Charset UTF_8 = Charset.forName("UTF-8");
 	private static final Pattern ERROR = Pattern.compile("Error</strong>: line (\\d+): ([^<]*)");
 	private static final Pattern COUNT = Pattern.compile("<count[^>]*>.*?<tag k=\"relations\" v=\"(\\d+)\"", Pattern.DOTALL);
 
@@ -57,8 +59,9 @@ public class OverpassRelationSearch {
 		OverpassQuery overpassQuery = new OverpassQuery(searchModel);
 		String response;
 		try {
-			response = restOperations.getForObject(overpassUrl + "?data={data}", String.class,
+			byte[] body = restOperations.getForObject(overpassUrl + "?data={data}", byte[].class,
 					overpassQuery.getQuery());
+			response = body == null ? null : new String(body, UTF_8);
 		}
 		catch (HttpClientErrorException e) {
 			if (e.getStatusCode() == HttpStatus.BAD_REQUEST)
