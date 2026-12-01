@@ -37,7 +37,7 @@ public class ReportServiceTest extends TestBase {
 
 	@Test
 	public void testGenerateReportDisconnected() throws Exception {
-		AnalyzerContext analyzerContext = helperService.createGraphContext(TestUtils.RELATION_2193374_DISCONNECTED);
+		AnalyzerContext analyzerContext = helperService.createGraphContext(TestUtils.RELATION_11118267_DISCONNECTED);
 		Report report = reportService.generateReport(analyzerContext);
 		assertEquals(Rating.DISCONNECTED, report.getRelationRating().getRating());
 		StringBuilder sb = new StringBuilder();
@@ -52,21 +52,16 @@ public class ReportServiceTest extends TestBase {
 				sb.append("\n");
 			}
 		}
-		assertEquals("Graph 1 (30.597)\n"
-				+ "  End Node Id: 10016785631\n    Closest Nodes: 10016785654 (0.040) 519478737 (1.694) 11428632164 (1.708)\n"
-				+ "  End Node Id: 1760323616\n    Closest Nodes: 10016785631 (13.175) 10016785654 (13.201) 2346717683 (13.956)\n"
-				+ "Graph 2 (2.182)\n"
-				+ "  End Node Id: 10016785654\n    Closest Nodes: 10016785631 (0.040) 519478737 (1.655) 11428632164 (1.669)\n"
-				+ "  End Node Id: 519478737\n    Closest Nodes: 11428632164 (0.019) 10016785654 (1.655) 10016785631 (1.694)\n"
-				+ "Graph 3 (2.886)\n"
-				+ "  End Node Id: 11428632164\n    Closest Nodes: 519478737 (0.019) 10016785654 (1.669) 10016785631 (1.708)\n"
-				+ "  End Node Id: 2346717683\n    Closest Nodes: 1389416769 (0.982) 10016405174 (2.250) 519478737 (2.342)\n"
-				+ "Graph 4 (1.354)\n"
-				+ "  End Node Id: 1389416769\n    Closest Nodes: 2346717683 (0.982) 10016405174 (1.271) 519475459 (1.702)\n"
-				+ "  End Node Id: 10016405174\n    Closest Nodes: 519475459 (0.618) 1389416769 (1.271) 2346717683 (2.250)\n"
-				+ "Graph 5 (3.445)\n"
-				+ "  End Node Id: 519475459\n    Closest Nodes: 10016405174 (0.618) 1389416769 (1.702) 2346717683 (2.672)\n"
-				+ "  End Node Id: 519476440\n    Closest Nodes: 519475459 (3.070) 10016405174 (3.672) 1389416769 (4.680)\n",
+		assertEquals("Graph 1 (1.061)\n"
+				+ "  End Node Id: 13262556668\n    Closest Nodes: 4449137431 (0.040) 13188951698 (0.580) 1473008299 (0.588)\n"
+				+ "  End Node Id: 863095540\n    Closest Nodes: 13262556668 (0.628) 4449137431 (0.641) 13188951698 (1.172)\n"
+				+ "Graph 2 (1.585)\n"
+				+ "  End Node Id: 13749130774\n    Closest Nodes: 13188951698 (0.513) 1473008299 (0.518) 13262556668 (0.670)\n"
+				+ "  End Node Id: 3027726878\n    Closest Nodes: 1473008299 (0.845) 13188951698 (0.852) 13749130774 (0.989)\n"
+				+ "  End Node Id: 1473008299\n    Closest Nodes: 13188951698 (0.009) 13749130774 (0.518) 4449137431 (0.560)\n"
+				+ "Graph 3 (0.820)\n"
+				+ "  End Node Id: 4449137431\n    Closest Nodes: 13262556668 (0.040) 13188951698 (0.552) 1473008299 (0.560)\n"
+				+ "  End Node Id: 13188951698\n    Closest Nodes: 1473008299 (0.009) 13749130774 (0.513) 4449137431 (0.552)\n",
 				sb.toString());
 	}
 }
