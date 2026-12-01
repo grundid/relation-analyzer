@@ -40,6 +40,12 @@
 	</bean>
 
 	<bean id="restTemplate" class="org.springframework.web.client.RestTemplate">
+		<property name="requestFactory">
+			<bean class="org.springframework.http.client.SimpleClientHttpRequestFactory">
+				<property name="connectTimeout" value="10000" />
+				<property name="readTimeout" value="90000" />
+			</bean>
+		</property>
 	</bean>
 
 	<mvc:interceptors>
@@ -74,19 +80,6 @@
 		<property name="useCodeAsDefaultMessage" value="true"></property>
 		<property name="defaultEncoding" value="utf-8"></property>
 		<property name="fallbackToSystemLocale" value="false"></property>
-	</bean>
-
-	<!-- Transactions and Database -->
-
-	<bean id="dataSource" class="org.apache.commons.dbcp.BasicDataSource">
-		<property name="driverClassName" value="${db.driverClassName}" />
-		<property name="url" value="${db.url}" />
-		<property name="username" value="${db.username}" />
-		<property name="password" value="${db.password}" />
-	</bean>
-
-	<bean class="org.springframework.jdbc.core.JdbcTemplate">
-		<property name="dataSource" ref="dataSource" />
 	</bean>
 
 	<!-- Mailing -->

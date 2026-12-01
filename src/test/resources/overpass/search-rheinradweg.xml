@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Overpass API 0.7.62.11 87bfad18">
+<note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
+<meta osm_base="2026-11-30T10:29:36Z"/>
+
+  <count id="0">
+    <tag k="nodes" v="0"/>
+    <tag k="ways" v="0"/>
+    <tag k="relations" v="44"/>
+    <tag k="total" v="44"/>
+  </count>
+  <relation id="2171555">
+    <tag k="alt_name" v="Rhine Route"/>
+    <tag k="colour" v="#2f5093"/>
+    <tag k="cycle_network" v="EuroVelo"/>
+    <tag k="distance" v="1230"/>
+    <tag k="name" v="EuroVelo 15 - Rheinradweg"/>
+    <tag k="name:cs" v="EuroVelo 15 - Rýnská stezka"/>
+    <tag k="name:de" v="EuroVelo 15 - Rheinradweg"/>
+    <tag k="name:en" v="EuroVelo 15 - Rhine Route"/>
+    <tag k="name:fr" v="EuroVelo 15 - Véloroute Rhin"/>
+    <tag k="name:hu" v="EuroVelo 15 - Rajna menti kerékpár útvonal"/>
+    <tag k="name:it" v="EuroVelo 15 - Itinerario del Reno"/>
+    <tag k="name:nl" v="EuroVelo 15 - Rijnfietsroute"/>
+    <tag k="name:pl" v="EuroVelo 15 - Szlak Renu"/>
+    <tag k="name:sk" v="EuroVelo 15 - Rýnska trasa"/>
+    <tag k="name:tr" v="EuroVelo 15 - Ren Nehri Bisiklet Rotası"/>
+    <tag k="network" v="icn"/>
+    <tag k="operator" v="European Cyclists' Federation"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="source" v="European Cyclists' Federation (ECF)"/>
+    <tag k="type" v="superroute"/>
+    <tag k="website" v="http://www.rhinecycleroute.eu/"/>
+    <tag k="wikidata" v="Q869924"/>
+    <tag k="wikipedia" v="de:Rheinradweg (EV15)"/>
+  </relation>
+  <relation id="6133691">
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Variante Burkheim"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="6133803">
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Variante Tuniberg"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="6133827">
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Variante Sasbach"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="6159522">
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Variante Rheinwald"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="6159530">
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Variante Rheinhausen"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="9744563">
+    <tag k="colour" v="#003399"/>
+    <tag k="cycle_network" v="EuroVelo"/>
+    <tag k="from" v="Basel Grenze"/>
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Basel Grenze - St. Alban-Vorstadt"/>
+    <tag k="name:en" v="EuroVelo 15 - Rhine Route - Basel Border - St. Alban-Vorstadt"/>
+    <tag k="name:fr" v="EuroVelo 15 - Véloroute Rhin - Frontière de Bâle - St. Alban-Vorstadt"/>
+    <tag k="name:it" v="EuroVelo 15 - Itinerario del Reno - Confine di Basilea - St. Alban-Vorstadt"/>
+    <tag k="name:nl" v="EuroVelo 15 - Rijnfietsroute - Grens Bazel - St. Alban-Vorstadt"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="to" v="St. Alban-Vorstadt, Basel"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="11382466">
+    <tag k="colour" v="#2F5093"/>
+    <tag k="cycle_network" v="EuroVelo"/>
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Teilstrecke Bingen - Köln"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://eurovelo.com/ev15/from-bingen-to-cologne-through-the-legendary-landscapes-of-the-romantic-rhine"/>
+  </relation>
+  <relation id="11480946">
+    <tag k="colour" v="#2F5093"/>
+    <tag k="cycle_network" v="EuroVelo"/>
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Teilstrecke Grenze Frankreich - Bingen"/>
+    <tag k="network" v="icn"/>
+    <tag k="osmc:symbol" v="blue:blue:yellow_cyclist"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="symbol" v="Blaues Quadrat, mitting ein gelber Radler, dessen Räder des Fahrrads Sterne der EU-Flagge sind, über ihm weiß &quot;Rhein&quot;, unter ihm weiß &quot;Rheinradweg 15&quot;"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://eurovelo.com/ev15/from-karlsruhe-to-bingen-through-the-vineyards"/>
+  </relation>
+  <relation id="11491037">
+    <tag k="colour" v="#2F5093"/>
+    <tag k="cycle_network" v="EuroVelo"/>
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Teilstrecke Kamp-Bornhofen - Köln"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+    <tag k="url" v="https://www.radwanderland.de/radrouten/Rheinradweg?subroute=4"/>
+  </relation>
+  <relation id="12586518">
+    <tag k="colour" v="#2F5093"/>
+    <tag k="cycle_network" v="EuroVelo"/>
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Teilstrecke Köln - Grenze Niederlande"/>
+    <tag k="network" v="icn"/>
+    <tag k="note" v="Oraniendeich bis in 2022 gesperrt;route umgeleitet über B220"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://eurovelo.com/ev15/from-cologne-to-arnhem-through-the-largest-industrial-centre-in-europe"/>
+  </relation>
+  <relation id="12586519">
+    <tag k="colour" v="#2F5093"/>
+    <tag k="cycle_network" v="EuroVelo"/>
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Teilstrecke Köln - Moers"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://eurovelo.com/ev15/from-cologne-to-arnhem-through-the-largest-industrial-centre-in-europe"/>
+  </relation>
+  <relation id="12586520">
+    <tag k="colour" v="#2F5093"/>
+    <tag k="cycle_network" v="EuroVelo"/>
+    <tag k="fixme" v="Die Relation ist sehr groß und könnte aufgeteilt werden."/>
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Ingelheim–Grenze Rhein-Neckar-Kreis/Landkreis Karlsruhe"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://eurovelo.com/ev15/from-karlsruhe-to-bingen-through-the-vineyards"/>
+  </relation>
+  <relation id="12586521">
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Teilstrecke Basel - Karlsruhe"/>
+    <tag k="network" v="icn"/>
+    <tag k="note" v="Zwischen Stadtgrenze Karlsruhe beim Ölhafen und Rußheim unbeschildert, daher dort nicht erfasst. Teilstrecke bis Karlsruhe inkl. kompletter Route im Stadtgebiet."/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="superroute"/>
+    <tag k="website" v="https://eurovelo.com/ev15/from-basel-to-karlsruhe-through-alsace-and-the-german-vineyards"/>
+  </relation>
+  <relation id="12586522">
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Teilstrecke Schaffhausen - Basel"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://eurovelo.com/ev15/from-lake-constance-to-basel-via-the-rhine-falls"/>
+  </relation>
+  <relation id="13087687">
+    <tag k="name" v="Dienheim - Rheinradweg Richtung Eich und Worms"/>
+    <tag k="network" v="lcn"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="13226383">
+    <tag k="fixme" v="recheck"/>
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Verbindung Bonn Konrad-Adenauer-Brücke"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="13226384">
+    <tag k="fixme" v="recheck"/>
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Verbindung Bonn Friedrich-Ebert-Brücke"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="13226385">
+    <tag k="fixme" v="recheck"/>
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Verbindung Bonn Kennedybrücke"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="13226386">
+    <tag k="fixme" v="recheck"/>
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Verbindung Autofähre Mondorf-Graurheindorf"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="13226387">
+    <tag k="fixme" v="recheck"/>
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Verbindung Personenfähre Lülsdorf-Wesseling"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="13226388">
+    <tag k="fixme" v="recheck"/>
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Verbindung Leverkusen Rheinbrücke"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="13226389">
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Verbindung Düsseldorf Fleher Brücke"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="13226390">
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Verbindung Düsseldorf Theodor-Heuss-Brücke"/>
+    <tag k="network" v="rcn"/>
+    <tag k="ref" v="ERS"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="13226391">
+    <tag k="fixme" v="recheck"/>
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Verbindung Duisburg Friedrich-Ebert-Brücke"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="13226392">
+    <tag k="fixme" v="recheck"/>
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Verbindung Autoschnellfähre Bad Godesberg-Niederdollendorf"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="13226393">
+    <tag k="fixme" v="recheck"/>
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Verbindung Rheinfähre Königswinter"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="13226394">
+    <tag k="fixme" v="recheck"/>
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Verbindung Fähre Bad Honnef"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="13226395">
+    <tag k="fixme" v="recheck"/>
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Verbindung Kollerfähre"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="13226396">
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Verbindung Karlsruhe Rheinbrücke"/>
+    <tag k="network" v="icn"/>
+    <tag k="note" v="von rheinland-pfälzischer Seite nicht beschildert, unterwegs aber in beide Richtungen"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="13226397">
+    <tag k="fixme" v="recheck"/>
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Variante Neuss Hafen"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="13226398">
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Verbindung Köln Rodenkirchener Brücke"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="13226399">
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Verbindung Köln Deutzer Brücke"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="13363826">
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Verbindung Köln Zoobrücke"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="13372010">
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Verbindung Köln Mülheimer Brücke"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="13469495">
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Teilstrecke Konstanz - Stein am Rhein"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://eurovelo.com/ev15/from-lake-constance-to-basel-via-the-rhine-falls"/>
+  </relation>
+  <relation id="13542277">
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Verbindung Köln Südbrücke"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="13545235">
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Verbindung Rheinfähre Zons-Urdenbach"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="13545240">
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Verbindung Köln Hohenzollernbrücke"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="13551715">
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Verbindung Rheinfähre Düsseldorf-Kaiserswerth-Langst"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="13551720">
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Verbindung Düsseldorf Josef-Kardinal-Frings-Brücke"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="13551724">
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Verbindung Rheinfähre Köln-Langel-Hitdorf"/>
+    <tag k="network" v="icn"/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="13926722">
+    <tag k="colour" v="#429ddd"/>
+    <tag k="cycle_network" v="EuroVelo"/>
+    <tag k="name" v="EuroVelo 3 - Pilgrim's Route - part Germany Rheinradweg"/>
+    <tag k="name:cs" v="EuroVelo 3 - Poutnická trasa - sekce Německo Rheinradweg"/>
+    <tag k="name:de" v="EuroVelo 3 - Pilgerweg - Teil Deutschland Rheinradweg"/>
+    <tag k="name:en" v="EuroVelo 3 - Pilgrim's Route - part Germany Rheinradweg"/>
+    <tag k="name:es" v="EuroVelo 3 - Ruta de los Peregrinos - parte Alemania Rheinradweg"/>
+    <tag k="name:fi" v="EuroVelo 3 - Pyhiinvaeltajan reitti - osa Saksa Rheinradweg"/>
+    <tag k="name:fr" v="EuroVelo 3 - La route des pèlerins - portion Allemagne Rheinradweg"/>
+    <tag k="name:nl" v="EuroVelo 3 - Pelgrimsroute - deel Duitsland Rheinradweg"/>
+    <tag k="name:pl" v="EuroVelo 3 - Szlak Pielgrzymi - część Niemcy Rheinradweg"/>
+    <tag k="name:sk" v="EuroVelo 3 - Pútnická trasa - sekcia Nemecko Rheinradweg"/>
+    <tag k="network" v="icn"/>
+    <tag k="note" v="nicht ausgeschildert/not signposted"/>
+    <tag k="ref" v="EV3"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://de.eurovelo.com/ev3/germany"/>
+  </relation>
+  <relation id="19905094">
+    <tag k="colour" v="#2F5093"/>
+    <tag k="cycle_network" v="EuroVelo"/>
+    <tag k="name" v="EuroVelo 15 - Rheinradweg - Landkreis Karlsruhe"/>
+    <tag k="network" v="icn"/>
+    <tag k="note" v="Keine Beschilderung zwischen Rußheim und Karlsruhe Ölhafen. Mehrere unbeschilderte Abschnitte im restlichen Teil (dort Lücken)"/>
+    <tag k="note:en" v="This route has gaps because it has gaps on the ground."/>
+    <tag k="ref" v="EV15"/>
+    <tag k="route" v="bicycle"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://eurovelo.com/ev15/from-karlsruhe-to-bingen-through-the-vineyards"/>
+  </relation>
+
+</osm>

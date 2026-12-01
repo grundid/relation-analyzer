@@ -1,6 +1,6 @@
 FROM tomcat:9-alpine
 
-ADD https://jdbc.postgresql.org/download/postgresql-42.0.0.jar /usr/local/tomcat/lib
+ENV OVERPASS_URL=https://overpass-api.de/api/interpreter
 
 COPY src /build/src
 COPY pom.xml /build

@@ -1,0 +1,147 @@
+#!/usr/bin/env python3
+"""Smoke tests for a running Relation Analyzer instance.
+
+Usage:
+  smoke-test [--base-url=<url>]
+  smoke-test --expect-unavailable [--base-url=<url>]
+  smoke-test -h | --help
+
+Options:
+  --base-url=<url>       Base URL of the running instance [default: http://localhost:8080/].
+  --expect-unavailable   Only check that the search reports an unreachable Overpass server.
+  -h --help              Show this screen.
+"""
+import html
+import importlib
+import re
+import site
+import subprocess
+import sys
+import time
+import urllib.parse
+import urllib.request
+
+
+def ensure_package(name):
+  """Import a package, installing it with pip first if it is missing."""
+  try:
+    return importlib.import_module(name)
+  except ImportError:
+    command = [sys.executable, "-m", "pip", "install", "--quiet", name]
+    if subprocess.call(command) != 0:
+      subprocess.check_call(command + ["--break-system-packages"])
+    site.addsitedir(site.getusersitepackages())
+    importlib.invalidate_caches()
+    return importlib.import_module(name)
+
+
+class SmokeTest:
+  """Runs HTTP checks against a Relation Analyzer instance and records the results."""
+
+  def __init__(self, base_url, retry_unavailable):
+    """Store the base URL and whether to retry searches that report Overpass as unavailable."""
+    self.base_url = base_url if base_url.endswith("/") else base_url + "/"
+    self.retry_unavailable = retry_unavailable
+    self.failures = []
+
+  def get(self, path, params=None, language="en"):
+    """Return the final URL and the decoded body of a GET request, following redirects."""
+    if path != "searchRelation":
+      print("     GET %s%s" % (path, "?" + urllib.parse.urlencode(params) if params else ""))
+    url = self.base_url + path + ("?" + urllib.parse.urlencode(params) if params else "")
+    request = urllib.request.Request(url, headers={"Accept-Language": language})
+    with urllib.request.urlopen(request, timeout=180) as response:
+      return response.geturl(), response.read().decode("utf-8")
+
+  def search(self, params, language="en"):
+    """Return the result rows, the shown/total counts and the page text of a search, retrying while Overpass is unavailable."""
+    for attempt in range(1, 5):
+      start = time.time()
+      body = self.get("searchRelation", params, language)[1]
+      rows = []
+      for row in re.findall(r'<tr class="[^"]*">(.*?)</tr>', body, re.S):
+        cells = [html.unescape(re.sub(r"<[^>]+>", "", cell)).strip() for cell in re.findall(r"<td>(.*?)</td>", row, re.S)]
+        rows.append(dict(zip(["id", "name", "type", "route", "ref", "network", "operator"], cells)))
+      match = re.search(r"(\d+)/(\d+)\.", body)
+      counts = (int(match.group(1)), int(match.group(2))) if match else (0, 0)
+      text = html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", body)))
+      alerts = [html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", a))).strip() for a in re.findall(r'class="alert alert-error">(.*?)</div>', body, re.S)]
+      print("     search %s [%s]: %d/%d, %.1fs%s" % (urllib.parse.urlencode(params), language, counts[0], counts[1], time.time() - start, " | " + " | ".join(alerts) if alerts else ""))
+      if not self.retry_unavailable or "The search is not available right now." not in text or attempt == 4:
+        return rows, counts, text
+      delay = 30 * attempt
+      print("     Overpass unavailable, retrying in %ds (attempt %d of 4)" % (delay, attempt + 1))
+      time.sleep(delay)
+
+  def check(self, number, name, condition, detail=""):
+    """Print the outcome of one check and remember it if it failed."""
+    print(("PASS" if condition else "FAIL") + " %2d %s %s" % (number, name, detail))
+    if not condition:
+      self.failures.append(number)
+
+  def run(self):
+    """Run all checks that need a reachable Overpass server."""
+    rows, counts, text = self.search({"name": "rheinradweg", "route": "bicycle"})
+    names = [row["name"].lower() for row in rows]
+    self.check(2, "search", rows and all("rheinradweg" in n for n in names) and all(row["route"] == "bicycle" for row in rows), "%d relations" % len(rows))
+    self.check(2, "sorted by name", names == sorted(names), "")
+    regex = self.search({"name": "rhein.*radweg"})[1][1]
+    self.check(4, "regular expression", regex > counts[1], "%d > %d" % (regex, counts[1]))
+    routes = [row["route"] for row in self.search({"name": "rhein", "route": "bic"})[0]]
+    self.check(5, "prefix match", routes and all(r.lower().startswith("bic") for r in routes), "%d relations" % len(routes))
+    cycle = [row["route"] for row in self.search({"name": "rhein", "route": "cycle"})[0]]
+    self.check(5, "prefix not substring", "bicycle" not in cycle, "%d relations" % len(cycle))
+    upper = self.search({"name": "RHEINRADWEG", "route": "bicycle"})[1][1]
+    self.check(6, "case-insensitive", upper == counts[1], "%d == %d" % (upper, counts[1]))
+    umlaut_upper = self.search({"name": "KÖLN", "type": "route"})[1][1]
+    umlaut_lower = self.search({"name": "köln", "type": "route"})[1][1]
+    self.check(6, "case-insensitive non-ASCII", umlaut_upper == umlaut_lower > 0, "%d == %d" % (umlaut_upper, umlaut_lower))
+    alternation = {row["route"] for row in self.search({"name": "rhein", "route": "bic|foot"})[0]}
+    self.check(7, "alternation", alternation and all(re.match(r"(?i)(bic|foot)", r) for r in alternation), str(sorted(alternation)))
+    shown_total, large_text = self.search({"name": "weg"})[1:]
+    self.check(8, "large result", shown_total[0] == 100 < shown_total[1] and "Showing maximum allowed results" in large_text, "%d/%d" % shown_total)
+    for params in [{"name": ".*"}, {"name": ".{2,}", "route": ".+"}, {"name": ""}]:
+      self.check(9, "match-everything rejected", "Please fill in at least one search field." in self.search(params)[2], str(params))
+    networks = [row["network"] for row in self.search({"name": "rheinradweg", "network": ".*"})[0]]
+    self.check(10, "tag exists", networks and all(networks), "%d relations" % len(networks))
+    for params, label in [({"name": "rhein", "route": "rhein("}, "Route"), ({"name": 'rhein"'}, "Relation Name"), ({"type": "route", "operator": "*"}, "Operator")]:
+      self.check(11, "invalid pattern", "Invalid search pattern in %s." % label in self.search(params)[2], label)
+    self.check(12, "German message", "Ungültiges Suchmuster in Route." in self.search({"name": "rhein", "route": "rhein("}, "de")[2], "")
+    url = self.get("quickSearch", {"query": "rheinradweg"})[0]
+    self.check(14, "quick search text", "searchRelation" in url and "name=rheinradweg" in url, url)
+    url = self.get("quickSearch", {"query": "5504331"})[0]
+    self.check(14, "quick search number", "analyzeRelation" in url and "relationId=5504331" in url, url)
+    page = self.get("searchRelation", {"name": "rheinradweg"})[1]
+    source = re.search(r"#relationType'\)\.typeahead\(\{source:(\[[^\]]*\])", page)
+    self.check(15, "suggestions", source is not None and '"route"' in source.group(1), source.group(1)[:60] if source else "")
+    itc = [row["id"] for row in self.search({"operator": "itc", "route": "hiking", "network": "lwn"})[0]]
+    self.check(16, "deleted relation gone", "6001376" not in itc, "")
+    self.check(16, "new relation listed", "16545245" in [row["id"] for row in self.search({"name": "Juelstrup Sø"})[0]], "")
+    analysis = self.get("analyzeRelation", {"relationId": "5504331"})[1]
+    self.check(17, "analysis", "5504331" in analysis and "Internal error" not in analysis, "")
+    export = self.get("exportRelation/gpx", {"relationId": "5504331"})[1]
+    self.check(17, "GPX export", "<gpx" in export and "<trkpt" in export, "%d bytes" % len(export))
+
+  def run_unavailable(self):
+    """Check the message shown when the Overpass server cannot be reached."""
+    text = self.search({"name": "rheinradweg"})[2]
+    self.check(13, "server unavailable", "The search is not available right now." in text, "")
+
+
+def main():
+  """Parse the command line, run the checks and exit non-zero on failure."""
+  sys.stdout.reconfigure(line_buffering=True)
+  docopt = ensure_package("docopt").docopt
+  arguments = docopt(__doc__)
+  print("Smoke test of %s" % arguments["--base-url"])
+  smoke_test = SmokeTest(arguments["--base-url"], not arguments["--expect-unavailable"])
+  if arguments["--expect-unavailable"]:
+    smoke_test.run_unavailable()
+  else:
+    smoke_test.run()
+  print("%d check(s) failed: %s" % (len(smoke_test.failures), smoke_test.failures) if smoke_test.failures else "All checks passed")
+  sys.exit(1 if smoke_test.failures else 0)
+
+
+if __name__ == "__main__":
+  main()

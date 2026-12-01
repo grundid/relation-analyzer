@@ -23,13 +23,19 @@ import org.osmsurround.ra.dao.Relation;
 
 public class SearchResult {
 
+	public static final int MAX_DISPLAY_AMOUNT = 100;
+
 	private List<Relation> relations;
 	private int totalAmount;
 	private int displayAmount;
 
 	public SearchResult(List<Relation> relations) {
-		this.totalAmount = relations.size();
-		this.displayAmount = Math.min(100, totalAmount);
+		this(relations, relations.size());
+	}
+
+	public SearchResult(List<Relation> relations, int totalAmount) {
+		this.totalAmount = totalAmount;
+		this.displayAmount = Math.min(MAX_DISPLAY_AMOUNT, relations.size());
 		this.relations = relations.subList(0, displayAmount);
 	}
 

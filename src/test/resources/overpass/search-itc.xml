@@ -1,0 +1,910 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Overpass API 0.7.62.11 87bfad18">
+<note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
+<meta osm_base="2026-12-01T08:30:41Z"/>
+
+  <count id="0">
+    <tag k="nodes" v="0"/>
+    <tag k="ways" v="0"/>
+    <tag k="relations" v="1884"/>
+    <tag k="total" v="1884"/>
+  </count>
+  <relation id="282071">
+    <tag k="alt_name:en" v="Shvil Israel"/>
+    <tag k="colour" v="orange"/>
+    <tag k="image" v="https://upload.wikimedia.org/wikipedia/commons/9/90/PikiWiki_Israel_12132_Geography_of_Israel.jpg"/>
+    <tag k="image1" v="https://upload.wikimedia.org/wikipedia/commons/3/33/IHM_שביל_ישראל_2.jpeg"/>
+    <tag k="image2" v="https://upload.wikimedia.org/wikipedia/commons/d/dd/IHM_שביל_ישראל_3.jpeg"/>
+    <tag k="int_name" v="Israel Trail"/>
+    <tag k="int_name:en" v="Israel Trail"/>
+    <tag k="name" v="שביל ישראל"/>
+    <tag k="name:ar" v="ممر إسرائيل الوطني"/>
+    <tag k="name:de" v="Israel National Trail"/>
+    <tag k="name:en" v="Israel National Trail"/>
+    <tag k="name:he" v="שביל ישראל"/>
+    <tag k="network" v="nwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="orange:orange:white_right:blue_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="short_name" v="INT"/>
+    <tag k="type" v="route"/>
+    <tag k="wikidata" v="Q583897"/>
+    <tag k="wikipedia" v="he:שביל ישראל"/>
+    <tag k="wikipedia:en" v="Israel National Trail"/>
+    <tag k="wikipedia:he" v="שביל ישראל"/>
+  </relation>
+  <relation id="364191">
+    <tag k="alt_name:he" v="דרך הבשורה"/>
+    <tag k="colour" v="orange"/>
+    <tag k="name" v="שביל ישו"/>
+    <tag k="name:ar" v="ممر عيسى"/>
+    <tag k="name:de" v="Jesusweg"/>
+    <tag k="name:en" v="Jesus Trail"/>
+    <tag k="name:he" v="שביל ישו"/>
+    <tag k="name:hu" v="Jézus-ösvény"/>
+    <tag k="network" v="rwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="orange:white:orange_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://jesustrail.com/"/>
+    <tag k="wikidata" v="Q1149449"/>
+    <tag k="wikipedia" v="he:שביל ישו"/>
+    <tag k="wikipedia:en" v="Jesus Trail"/>
+    <tag k="wikipedia:he" v="שביל ישו"/>
+  </relation>
+  <relation id="568661">
+    <tag k="colour" v="green"/>
+    <tag k="description" v="שביל באורך 130 ק&quot;מ לאורך הצד המזרחי של רמת הגולן. השביל מתחיל בצפון באתר החרמון (הקופות) ובדרום הרמה בעין עקוב (תאופיק). השביל מסומן בסימון שבילים בצבעים לבן, כחול וירוק וסומן ע&quot;י הוועדה לשבילי ישראל ביוזמת עמותת תיירות גולן."/>
+    <tag k="description:he" v="שביל באורך 130 ק&quot;מ לאורך הצד המזרחי של רמת הגולן. השביל מתחיל בצפון באתר החרמון (הקופות) ובדרום הרמה בעין עקוב (תאופיק). השביל מסומן בסימון שבילים בצבעים לבן, כחול וירוק וסומן ע&quot;י הוועדה לשבילי ישראל ביוזמת עמותת תיירות גולן."/>
+    <tag k="name" v="שביל הגולן"/>
+    <tag k="name:ar" v="ممر الجولان"/>
+    <tag k="name:en" v="Golan Trail"/>
+    <tag k="name:he" v="שביל הגולן"/>
+    <tag k="network" v="rwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="green:green:white_right:blue_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://tourgolan.org.il/golan-trail/"/>
+    <tag k="wikidata" v="Q6883092"/>
+    <tag k="wikipedia" v="he:שביל הגולן"/>
+    <tag k="wikipedia:he" v="שביל הגולן"/>
+  </relation>
+  <relation id="1281646">
+    <tag k="name" v="דרך נוף דרומית"/>
+    <tag k="name:en" v="Southern Scenic Road"/>
+    <tag k="name:he" v="דרך נוף דרומית"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="blue:white:blue_stripe"/>
+    <tag k="ref" v="9362"/>
+    <tag k="route" v="road"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1281678">
+    <tag k="name" v="דרך נוף צפונית"/>
+    <tag k="name:en" v="Northen Scenic Route"/>
+    <tag k="name:he" v="דרך נוף צפונית"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="black:white:black_stripe"/>
+    <tag k="ref" v="9344"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1281833">
+    <tag k="description" v="ע&quot;ש ראש ממשלת קנדה. הדרך עוברת על רכס המשלטים."/>
+    <tag k="description:he" v="ע&quot;ש ראש ממשלת קנדה. הדרך עוברת על רכס המשלטים."/>
+    <tag k="name" v="דרך דיפנבייקר"/>
+    <tag k="name:en" v="Diefenbaker Route"/>
+    <tag k="name:he" v="דרך דיפנבייקר"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="red:white:red_stripe"/>
+    <tag k="ref" v="9347"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1281834">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="blue:white:blue_stripe"/>
+    <tag k="ref" v="9340"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1281868">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="red:white:red_stripe"/>
+    <tag k="ref" v="9346"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1281869">
+    <tag k="alt_name:ar" v="وادي كسلون"/>
+    <tag k="colour" v="red"/>
+    <tag k="image" v="https://upload.wikimedia.org/wikipedia/commons/0/04/IHM_נחל_כסלון.jpeg"/>
+    <tag k="name" v="נחל כסלון"/>
+    <tag k="name:ar" v="واد كسلون"/>
+    <tag k="name:en" v="Nahal Kisalon"/>
+    <tag k="name:he" v="נחל כסלון"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="red:white:red_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282167">
+    <tag k="description" v="מוביל למפל גמלא"/>
+    <tag k="description:he" v="מוביל למפל גמלא"/>
+    <tag k="name" v="שביל הדולמנים"/>
+    <tag k="name:en" v="Dolmen Trail"/>
+    <tag k="name:he" v="שביל הדולמנים"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="red:white:red_stripe"/>
+    <tag k="ref" v="1532"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282469">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="blue:white:blue_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282470">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="green:white:green_stripe"/>
+    <tag k="ref" v="9306"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282471">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="black:white:black_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282480">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="red:white:red_stripe"/>
+    <tag k="ref" v="7149"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282487">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="black:white:black_stripe"/>
+    <tag k="ref" v="10316"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282490">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="black:white:black_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282499">
+    <tag k="description" v="נחל כידוד מסלול מעגלי"/>
+    <tag k="description:he" v="נחל כידוד מסלול מעגלי"/>
+    <tag k="name" v="נחל כידוד עילי"/>
+    <tag k="name:he" v="נחל כידוד עילי"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="green:white:green_stripe"/>
+    <tag k="ref" v="11260"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282501">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="blue:white:blue_stripe"/>
+    <tag k="ref" v="11244"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282503">
+    <tag k="name" v="עוקף נחל פראים"/>
+    <tag k="name:he" v="עוקף נחל פראים"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="red:white:red_stripe"/>
+    <tag k="ref" v="11250"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282505">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="black:white:black_stripe"/>
+    <tag k="ref" v="11255"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282509">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="red:white:red_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282510">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="blue:white:blue_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282526">
+    <tag k="network" v="lwn"/>
+    <tag k="note" v="transparent colour"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="black:white"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282532">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="red:white:red_stripe"/>
+    <tag k="ref" v="10340"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282533">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="blue:white:blue_stripe"/>
+    <tag k="ref" v="10362"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282534">
+    <tag k="colour" v="black"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="black:white:black_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282535">
+    <tag k="colour" v="green"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="green:white:green_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282565">
+    <tag k="alt_name" v="שביל הפלמ&quot;ח"/>
+    <tag k="alt_name:en" v="HaPalmah Path"/>
+    <tag k="alt_name:he" v="שביל הפלמ&quot;ח"/>
+    <tag k="colour" v="red"/>
+    <tag k="name" v="מעלה ישע"/>
+    <tag k="name:en" v="Yesha Pass"/>
+    <tag k="name:he" v="מעלה ישע"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="red:white:red_stripe"/>
+    <tag k="ref" v="2071"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282589">
+    <tag k="name" v="מערת אצבע"/>
+    <tag k="name:he" v="מערת אצבע"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="black:white:black_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282600">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="blue:white:blue_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282601">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="green:white:green_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282603">
+    <tag k="network" v="lwn"/>
+    <tag k="note" v="colour transparent"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="black:white"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282697">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="black:white:black_stripe"/>
+    <tag k="ref" v="14262"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282698">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="black:white:black_stripe"/>
+    <tag k="ref" v="14261"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282705">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="green:white:green_stripe"/>
+    <tag k="ref" v="9312"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282707">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="green:white:green_stripe"/>
+    <tag k="ref" v="9353"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282709">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="blue:white:blue_stripe"/>
+    <tag k="ref" v="9358"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282711">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="blue:white:blue_stripe"/>
+    <tag k="ref" v="9361"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282713">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="green:white:green_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282717">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="green:white:green_stripe"/>
+    <tag k="ref" v="9311"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282741">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="green:white:green_stripe"/>
+    <tag k="ref" v="2346"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282743">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="red:white:red_stripe"/>
+    <tag k="ref" v="2347"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282745">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="black:white:black_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1282747">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="blue:white:blue_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1283056">
+    <tag k="name" v="הר פיתולים"/>
+    <tag k="name:en" v="Har Pitulim"/>
+    <tag k="name:he" v="הר פיתולים"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="black:white:black_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1283226">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="black:white:black_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1283259">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="green:white:green_stripe"/>
+    <tag k="ref" v="11354"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1283261">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="red:white:red_stripe"/>
+    <tag k="ref" v="11240"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1283311">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="green:white:green_stripe"/>
+    <tag k="ref" v="9327"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1283315">
+    <tag k="alt_name:en" v="Einav Single"/>
+    <tag k="colour" v="green"/>
+    <tag k="description" v="סינגל מעגלי בגבעות הנמוכות בצפון-מערב הפארק. זורם ונוח ומתאים לכל הרוכבים, ממתחילים אשר ייהנו מן הרכיבה הרגועה, ועד לרוכבים המתקדמים שיגלו שהסינגל מאיץ בהם לתת בראש תוך שהוא זורק לעברם מכשולים טכניים קטנים המספקים זריקות אדרנלין ואפשרויות לזמן אוויר. אורך"/>
+    <tag k="description:he" v="תיאור שיווקי של הקופירייטר של קק&quot;ל: סינגל זורם, נוח, ומתאים לכל הרוכבים, ממתחילים אשר ייהנו מן הרכיבה הרגועה, ועד לרוכבים המתקדמים שיגלו שהסינגל מאיץ בהם לתת בראש תוך שהוא זורק לעברם מכשולים טכניים קטנים המספקים זריקות אדרנלין ואפשרויות לזמן אוויר."/>
+    <tag k="image" v="https://www.kkl.org.il/bike/files/Trips/Banners/1999_banner.jpg"/>
+    <tag k="mtb:type" v="crosscountry"/>
+    <tag k="name" v="סינגל עינב"/>
+    <tag k="name:en" v="Einav Trail"/>
+    <tag k="name:he" v="סינגל עינב"/>
+    <tag k="network" v="lcn"/>
+    <tag k="network:type" v="lcn"/>
+    <tag k="note" v="Yes it's operator is kkl"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="green:white:green_stripe"/>
+    <tag k="route" v="mtb"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://www.kkl.org.il/bike/trips/1999"/>
+  </relation>
+  <relation id="1283400">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="blue:white:blue_stripe"/>
+    <tag k="ref" v="9350"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1283911">
+    <tag k="description" v="צובה דרך עין הטייסים"/>
+    <tag k="description:he" v="צובה דרך עין הטייסים"/>
+    <tag k="name" v="צובה-נחל שורק"/>
+    <tag k="name:en" v="Zova - Nahal Sorek"/>
+    <tag k="name:he" v="צובה-נחל שורק"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="green:white:green_stripe"/>
+    <tag k="ref" v="9322"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1283912">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="blue:white:blue_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1283913">
+    <tag k="name" v="נחל רפאים תחתון"/>
+    <tag k="name:en" v="Nahal Sorek"/>
+    <tag k="name:he" v="נחל רפאים תחתון"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="red:white:red_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1288277">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="red:white:red_stripe"/>
+    <tag k="ref" v="18201"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1288278">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="green:white:green_stripe"/>
+    <tag k="ref" v="18202"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1288369">
+    <tag k="name" v="ציר הנפט"/>
+    <tag k="name:en" v="Zir HaNeft"/>
+    <tag k="name:he" v="ציר הנפט"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="black:white:black_stripe"/>
+    <tag k="ref" v="17182"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1289442">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="red:white:red_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1289462">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="black:white:black_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1289463">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="red:white:red_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1289472">
+    <tag k="colour" v="black"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="black:white:black_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1289500">
+    <tag k="colour" v="green"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="green:white:green_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1289501">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="red:white:red_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1291776">
+    <tag k="name" v="נוף הכרמל"/>
+    <tag k="name:en" v="Nof HaCarmel"/>
+    <tag k="name:he" v="נוף הכרמל"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="black:white:black_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1291777">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="red:white:red_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1292482">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="green:white:green_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1293248">
+    <tag k="description" v="דרך עפר עבירה לכל סוגי הרכב, העוברת לאורך צלע רכס הכרמל."/>
+    <tag k="description:he" v="דרך עפר עבירה לכל סוגי הרכב, העוברת לאורך צלע רכס הכרמל."/>
+    <tag k="name" v="נוף הכרמל"/>
+    <tag k="name:en" v="Nof HaCarmel"/>
+    <tag k="name:he" v="נוף הכרמל"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="green:white:green_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1295738">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="green:white:green_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1296341">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="black:white:black_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1297039">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="blue:white:blue_stripe"/>
+    <tag k="ref" v="9308"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1297040">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="black:white:black_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1297041">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="green:white:green_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1297094">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="blue:white:blue_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1297095">
+    <tag k="colour" v="green"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="green:white:green_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1297096">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="red:white:red_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1297100">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="blue:white:blue_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1297740">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="green:white:green_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1297834">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="red:white:red_stripe"/>
+    <tag k="ref" v="4236"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1297838">
+    <tag k="colour" v="blue"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="blue:white:blue_stripe"/>
+    <tag k="ref" v="4235"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1298020">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="green:white:green_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1298413">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="blue:white:blue_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1298757">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="green:white:green_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1298758">
+    <tag k="name" v="שביל הפסגה הר תבור"/>
+    <tag k="name:en" v="Summit Trail"/>
+    <tag k="name:he" v="שביל הפסגה הר תבור"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="black:white:black_stripe"/>
+    <tag k="ref" v="3250"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1298785">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="blue:white:blue_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1298951">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="black:white:black_stripe"/>
+    <tag k="ref" v="4242"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1299465">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="red:white:red_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1299516">
+    <tag k="alt_name:en" v="Meara stream"/>
+    <tag k="name" v="נחל המערה"/>
+    <tag k="name:en" v="Nahal Meara"/>
+    <tag k="name:he" v="נחל המערה"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="red:white:red_stripe"/>
+    <tag k="ref" v="9422"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+    <tag k="website" v="https://www.nakeb.co.il/hike/59"/>
+  </relation>
+  <relation id="1300400">
+    <tag k="name" v="חורבת עתאב"/>
+    <tag k="name:en" v="Itab ruins"/>
+    <tag k="name:he" v="חורבת עתאב"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="blue:white:blue_stripe"/>
+    <tag k="ref" v="9423"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1302132">
+    <tag k="bicycle" v="yes"/>
+    <tag k="name" v="חורבת מדרס - מצפה משואה"/>
+    <tag k="name:en" v="Midras ruins - Masua observatory"/>
+    <tag k="name:he" v="חורבת מדרס - מצפה משואה"/>
+    <tag k="network" v="lwn"/>
+    <tag k="note" v="הודעה מקק&quot;ל - השביל האדום 9446 ממצפה משואה לחירבית מידרס סגור זמנית לטיול ,עקב בעיות בטיחות בחציית כביש 38 (שדה ראייה מוגבל). אנו נערכים לאיתור מסלול חלופי שישרת את המטיילים הרבים הפוקדים את האזור."/>
+    <tag k="note:url" v="https://www.teva.org.il/?CategoryID=279&amp;ArticleID=430"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="red:white:red_stripe"/>
+    <tag k="ref" v="9446"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1302346">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="blue:white:blue_stripe"/>
+    <tag k="ref" v="11417"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1302347">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="red:white:red_stripe"/>
+    <tag k="ref" v="11419"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1302348">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="red:white:red_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1302349">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="green:white:green_stripe"/>
+    <tag k="ref" v="11402"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1302350">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="black:white:black_stripe"/>
+    <tag k="ref" v="11441"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1304294">
+    <tag k="bicycle" v="yes"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="blue:white:blue_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1304295">
+    <tag k="colour" v="red"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="red:white:red_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1304296">
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="blue:white:blue_stripe"/>
+    <tag k="ref" v="12132"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1306119">
+    <tag k="bicycle" v="yes"/>
+    <tag k="colour" v="green"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="green:white:green_stripe"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1307934">
+    <tag k="bicycle" v="yes"/>
+    <tag k="name" v="יתלה"/>
+    <tag k="name:en" v="Yitle"/>
+    <tag k="name:he" v="יתלה"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="black:white:black_stripe"/>
+    <tag k="ref" v="9356"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+  <relation id="1307935">
+    <tag k="name" v="עין כפירה"/>
+    <tag k="name:en" v="Ein Kfira"/>
+    <tag k="name:he" v="עין כפירה"/>
+    <tag k="network" v="lwn"/>
+    <tag k="operator" v="itc"/>
+    <tag k="osmc:symbol" v="green:white:green_stripe"/>
+    <tag k="ref" v="9217"/>
+    <tag k="route" v="hiking"/>
+    <tag k="type" v="route"/>
+  </relation>
+
+</osm>
