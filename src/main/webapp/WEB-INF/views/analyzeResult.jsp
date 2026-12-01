@@ -118,13 +118,15 @@
 <div class="graph">
 <p><spring:message code="label.graph"/>&nbsp;${itemStatus.index+1} (<spring:message code="label.graph.length" />: <fmt:formatNumber pattern="#,##0.000">${reportItem.length}</fmt:formatNumber>)</p>
 <c:forEach items="${reportItem.endNodeDistances}" var="endNode">
-<div>
+<div class="end-node">
 <p><spring:message code="label.end.node.id"/>: <osm:node>${endNode.node.id}</osm:node></p>
 
+<div class="closest-nodes">
 <spring:message code="label.closest.nodes"/>:
 <c:forEach items="${endNode.distances}" var="distanceNode">
 <osm:node>${distanceNode.node.id}</osm:node>&nbsp;[<osm:editLinks node1="${endNode.node}" node2="${distanceNode.node}"/>]&nbsp;(<fmt:formatNumber pattern="#,##0.000">${distanceNode.distance}</fmt:formatNumber>)
 </c:forEach>
+</div>
 
 </div>
 </c:forEach>

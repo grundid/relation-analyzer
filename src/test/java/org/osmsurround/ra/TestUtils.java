@@ -15,6 +15,7 @@ public abstract class TestUtils {
 	public static final long RELATION_37415 = 37415;
 	public static final long RELATION_959757_LINE_10 = 959757;
 	public static final long RELATION_954995_LINE_11 = 954995;
+	public static final long RELATION_2193374_DISCONNECTED = 2193374;
 
 	public static MockRestServiceServer prepareRestTemplateForRelation(RestTemplate restTemplate, long relationId) {
 		MockRestServiceServer mockServer = MockRestServiceServer.createServer(restTemplate);
