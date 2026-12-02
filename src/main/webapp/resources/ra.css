@@ -141,3 +141,13 @@
 .dist-unknown {
 	background-color: #DDD;
 }
+
+.graph {
+	margin-bottom: 18px;
+}
+.graph p {
+	margin: 0;
+}
+.graph .end-node, .graph .closest-nodes {
+	margin-left: 2em;
+}
